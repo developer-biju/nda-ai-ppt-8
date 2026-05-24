@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Worksheet — Class 8 | Notre Dame Academy NTPC Salakati</title>
+  <meta name="description" content="Practice worksheets for Artificial Intelligence — Class 8. Questions, answers, MCQ, True/False, Fill in the Blanks and more." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="worksheet.css" />
+</head>
+<body>
+
+<!-- Particles -->
+<div class="particles" id="particles"></div>
+
+<!-- Top Bar -->
+<header class="topbar">
+  <a href="index.html" class="back-btn">← Back to Slides</a>
+  <div class="topbar-center">
+    <span class="school-icon">🏫</span>
+    <div>
+      <div class="school-name">Notre Dame Academy NTPC Salakati</div>
+      <div class="teacher-credit">Biju Barman · PRT Computer</div>
+    </div>
+  </div>
+  <div class="topbar-actions">
+    <button class="action-btn" onclick="checkAll()">✅ Check All</button>
+    <button class="action-btn btn-reset" onclick="resetAll()">🔄 Reset</button>
+    <button class="action-btn btn-print" onclick="window.print()">🖨️ Print</button>
+  </div>
+</header>
+
+<!-- Score Banner -->
+<div class="score-banner" id="scoreBanner" style="display:none">
+  <div class="score-inner">
+    <span class="score-emoji" id="scoreEmoji">🎉</span>
+    <span id="scoreText"></span>
+    <button onclick="document.getElementById('scoreBanner').style.display='none'">✕</button>
+  </div>
+</div>
+
+<!-- Hero -->
+<section class="ws-hero">
+  <div class="ws-hero-content">
+    <div class="ws-badge">📝 Practice Worksheet</div>
+    <h1>Artificial Intelligence<br><span class="ws-gradient">Questions &amp; Answers</span></h1>
+    <p class="ws-subtitle">Class 8 · Computer Science · Academic Year 2025-26</p>
+    <div class="ws-meta">
+      <div class="meta-pill">⏱ 45 Minutes</div>
+      <div class="meta-pill">📋 80 Marks</div>
+      <div class="meta-pill">🔢 60+ Questions</div>
+      <div class="meta-pill">📚 6 Sections</div>
+    </div>
+    <div class="ws-instructions">
+      <strong>Instructions:</strong> Read each question carefully. Click your answer for MCQ / True-False. Fill the blanks for written questions. Press <em>"Check All"</em> to see your score!
+    </div>
+  </div>
+</section>
+
+<main class="ws-main">
+
+  <!-- ============================================================
+       SECTION A — MULTIPLE CHOICE QUESTIONS (MCQ)
+       ============================================================ -->
+  <section class="ws-section" id="sectionA">
+    <div class="section-header">
+      <div class="section-icon">🅐</div>
+      <div>
+        <h2>Section A — Multiple Choice Questions</h2>
+        <p>Choose the correct option. (1 mark each · 20 marks)</p>
+      </div>
+      <div class="section-score" id="scoreA">0/20</div>
+    </div>
+
+    <!-- Q1 -->
+    <div class="question-card" id="qA1">
+      <div class="q-number">Q1.</div>
+      <div class="q-body">
+        <div class="q-text">What does "AI" stand for?</div>
+        <div class="options">
+          <button class="opt-btn" onclick="mcq('qA1','a','d')">A) Automated Intelligence</button>
+          <button class="opt-btn" onclick="mcq('qA1','b','d')">B) Artificial Intelligence</button>
+          <button class="opt-btn" onclick="mcq('qA1','c','d')">C) Advanced Internet</button>
+          <button class="opt-btn" onclick="mcq('qA1','d','d')">D) Artificial Internet</button>
+        </div>
+        <div class="q-answer" id="qA1-ans">✅ <strong>B) Artificial Intelligence</strong> — AI stands for Artificial Intelligence, meaning intelligence shown by machines.</div>
+      </div>
+    </div>
+
+    <!-- Q2 -->
+    <div class="question-card" id="qA2">
+      <div class="q-number">Q2.</div>
+      <div class="q-body">
+        <div class="q-text">Who is called the "Father of Artificial Intelligence"?</div>
+        <div class="options">
+          <button class="opt-btn" onclick="mcq('qA2','a','b')">A) Alan Turing</button>
+          <button class="opt-btn" onclick="mcq('qA2','b','b')">B) John McCarthy</button>
+          <button class="opt-btn" onclick="mcq('qA2','c','b')">C) Bill Gates</button>
+          <button class="opt-btn" onclick="mcq('qA2','d','b')">D) Tim Berners-Lee</button>
+        </div>
+        <div class="q-answer" id="qA2-ans">✅ <strong>B) John McCarthy</strong> — He coined the term "Artificial Intelligence" in 1956 at the Dartmouth Conference.</div>
+      </div>
+    </div>
+
+    <!-- Q3 -->
+    <div class="question-card" id="qA3">
+      <div class="q-number">Q3.</div>
+      <div class="q-body">
+        <div class="q-text">Which of the following is an example of Natural Language Processing (NLP)?</div>
+        <div class="options">
+          <button class="opt-btn" onclick="mcq('qA3','a','c')">A) Face unlock on your phone</button>
+          <button class="opt-btn" onclick="mcq('qA3','b','c')">B) Self-driving car camera</button>
+          <button class="opt-btn" onclick="mcq('qA3','c','c')">C) Google Translate</button>
+          <button class="opt-btn" onclick="mcq('qA3','d','c')">D) Robot arm in a factory</button>
+        </div>
+        <div class="q-answer" id="qA3-ans">✅ <strong>C) Google Translate</strong> — NLP deals with human language. Google Translate converts one language to another using NLP.</div>
+      </div>
+    </div>
+
+    <!-- Q4 -->
+    <div class="question-card" id="qA4">
+      <div class="q-number">Q4.</div>
+      <div class="q-body">
+        <div class="q-text">Machine Learning is a branch of AI where computers learn from:</div>
+        <div class="options">
+          <button class="opt-btn" onclick="mcq('qA4','a','c')">A) Instructions written by humans</button>
+          <button class="opt-btn" onclick="mcq('qA4','b','c')">B) Simple rules</button>
+          <button class="opt-btn" onclick="mcq('qA4','c','c')">C) Data and experience</button>
+          <button class="opt-btn" onclick="mcq('qA4','d','c')">D) The internet only</button>
+        </div>
+        <div class="q-answer" id="qA4-ans">✅ <strong>C) Data and experience</strong> — ML teaches machines to learn from data patterns, just like how we learn from experience.</div>
+      </div>
+    </div>
+
+    <!-- Q5 -->
+    <div class="question-card" id="qA5">
+      <div class="q-number">Q5.</div>
+      <div class="q-body">
+        <div class="q-text">Which type of Machine Learning uses labeled data?</div>
+        <div class="options">
+          <button class="opt-btn" onclick="mcq('qA5','a','a')">A) Supervised Learning</button>
+          <button class="opt-btn" onclick="mcq('qA5','b','a')">B) Unsupervised Learning</button>
+          <button class="opt-btn" onclick="mcq('qA5','c','a')">C) Reinforcement Learning</button>
+          <button class="opt-btn" onclick="mcq('qA5','d','a')">D) Deep Learning</button>
+        </div>
+        <div class="q-answer" id="qA5-ans">✅ <strong>A) Supervised Learning</strong> — In supervised learning, the model is trained on data that has been labeled with the correct answers.</div>
+      </div>
+    </div>
+
+    <!-- Q6 -->
+    <div class="question-card" id="qA6">
+      <div class="q-number">Q6.</div>
+      <div class="q-body">
+        <div class="q-text">Computer Vision is used in which of the following?</div>
+        <div class="options">
+          <button class="opt-btn" onclick="mcq('qA6','a','a')">A) Face recognition on mobile phones</button>
+          <button class="opt-btn" onclick="mcq('qA6','b','a')">B) Grammar checking software</button>
+          <button class="opt-btn" onclick="mcq('qA6','c','a')">C) Voice assistants like Siri</button>
+          <button class="opt-btn" onclick="mcq('qA6','d','a')">D) Email spam filtering</button>
+        </div>
+        <div class="q-answer" id="qA6-ans">✅ <strong>A) Face recognition on mobile phones</strong> — Computer Vision enables computers to "see" and identify faces in images and videos.</div>
+      </div>
+    </div>
+
+    <!-- Q7 -->
+    <div class="question-card" id="qA7">
+      <div class="q-number">Q7.</div>
+      <div class="q-body">
+        <div class="q-text">Deep Learning uses structures inspired by the human:</div>
+        <div class="options">
+          <button class="opt-btn" onclick="mcq('qA7','a','b')">A) Heart</button>
+          <button class="opt-btn" onclick="mcq('qA7','b','b')">B) Brain (Neural Networks)</button>
+          <button class="opt-btn" onclick="mcq('qA7','c','b')">C) Eye</button>
+          <button class="opt-btn" onclick="mcq('qA7','d','b')">D) Lungs</button>
+        </div>
+        <div class="q-answer" id="qA7-ans">✅ <strong>B) Brain (Neural Networks)</strong> — Deep Learning uses Artificial Neural Networks, which mimic how neurons in the human brain connect and communicate.</div>
+      </div>
+    </div>
+
+    <!-- Q8 -->
+    <div class="question-card" id="qA8">
+      <div class="q-number">Q8.</div>
+      <div class="q-body">
+        <div class="q-text">Which AI learns by getting rewards and penalties?</div>
+        <div class="options">
+          <button class="opt-btn" onclick="mcq('qA8','a','c')">A) Supervised Learning</button>
+          <button class="opt-btn" onclick="mcq('qA8','b','c')">B) Unsupervised Learning</button>
+          <button class="opt-btn" onclick="mcq('qA8','c','c')">C) Reinforcement Learning</button>
+          <button class="opt-btn" onclick="mcq('qA8','d','c')">D) Deep Learning</button>
+        </div>
+        <div class="q-answer" id="qA8-ans">✅ <strong>C) Reinforcement Learning</strong> — It learns through trial and error. Good actions get rewards, bad ones get penalties — like training a pet!</div>
+      </div>
+    </div>
+
+    <!-- Q9 -->
+    <div class="question-card" id="qA9">
+      <div class="q-number">Q9.</div>
+      <div class="q-body">
+        <div class="q-text">Which famous AI chess program defeated world champion Garry Kasparov in 1997?</div>
+        <div class="options">
+          <button class="opt-btn" onclick="mcq('qA9','a','b')">A) AlphaGo</button>
+          <button class="opt-btn" onclick="mcq('qA9','b','b')">B) Deep Blue</button>
+          <button class="opt-btn" onclick="mcq('qA9','c','b')">C) ChatGPT</button>
+          <button class="opt-btn" onclick="mcq('qA9','d','b')">D) Watson</button>
+        </div>
+        <div class="q-answer" id="qA9-ans">✅ <strong>B) Deep Blue</strong> — IBM's Deep Blue became the first computer to defeat a reigning world chess champion under standard tournament time controls.</div>
+      </div>
+    </div>
+
+    <!-- Q10 -->
+    <div class="question-card" id="qA10">
+      <div class="q-number">Q10.</div>
+      <div class="q-body">
+        <div class="q-text">An Expert System is designed to:</div>
+        <div class="options">
+          <button class="opt-btn" onclick="mcq('qA10','a','b')">A) Play video games</button>
+          <button class="opt-btn" onclick="mcq('qA10','b','b')">B) Mimic the knowledge of a human expert</button>
+          <button class="opt-btn" onclick="mcq('qA10','c','b')">C) Control factory robots</button>
+          <button class="opt-btn" onclick="mcq('qA10','d','b')">D) Generate images from text</button>
+        </div>
+        <div class="q-answer" id="qA10-ans">✅ <strong>B) Mimic the knowledge of a human expert</strong> — Expert systems use a knowledge base and rules to make decisions like a specialist in a particular field.</div>
+      </div>
+    </div>
+
+    <!-- Q11 -->
+    <div class="question-card" id="qA11">
+      <div class="q-number">Q11.</div>
+      <div class="q-body">
+        <div class="q-text">Fuzzy Logic is different from regular computing because it can handle:</div>
+        <div class="options">
+          <button class="opt-btn" onclick="mcq('qA11','a','c')">A) Only TRUE or FALSE</button>
+          <button class="opt-btn" onclick="mcq('qA11','b','c')">B) Very large numbers</button>
+          <button class="opt-btn" onclick="mcq('qA11','c','c')">C) Partial truths (values between 0 and 1)</button>
+          <button class="opt-btn" onclick="mcq('qA11','d','c')">D) Only images</button>
+        </div>
+        <div class="q-answer" id="qA11-ans">✅ <strong>C) Partial truths (values between 0 and 1)</strong> — Fuzzy Logic allows degrees of truth, like "somewhat hot" = 0.7 instead of just yes/no.</div>
+      </div>
+    </div>
+
+    <!-- Q12 -->
+    <div class="question-card" id="qA12">
+      <div class="q-number">Q12.</div>
+      <div class="q-body">
+        <div class="q-text">Which AI chatbot was released by OpenAI in 2022 and became very popular?</div>
+        <div class="options">
+          <button class="opt-btn" onclick="mcq('qA12','a','b')">A) Siri</button>
+          <button class="opt-btn" onclick="mcq('qA12','b','b')">B) ChatGPT</button>
+          <button class="opt-btn" onclick="mcq('qA12','c','b')">C) Alexa</button>
+          <button class="opt-btn" onclick="mcq('qA12','d','b')">D) Cortana</button>
+        </div>
+        <div class="q-answer" id="qA12-ans">✅ <strong>B) ChatGPT</strong> — ChatGPT, made by OpenAI, became the fastest-growing application in history, reaching 100 million users in just 2 months!</div>
+      </div>
+    </div>
+
+    <!-- Q13 -->
+    <div class="question-card" id="qA13">
+      <div class="q-number">Q13.</div>
+      <div class="q-body">
+        <div class="q-text">Which of these is an example of a Robot used in space?</div>
+        <div class="options">
+          <button class="opt-btn" onclick="mcq('qA13','a','c')">A) Atlas</button>
+          <button class="opt-btn" onclick="mcq('qA13','b','c')">B) Pepper</button>
+          <button class="opt-btn" onclick="mcq('qA13','c','c')">C) Perseverance Rover</button>
+          <button class="opt-btn" onclick="mcq('qA13','d','c')">D) Spot</button>
+        </div>
+        <div class="q-answer" id="qA13-ans">✅ <strong>C) Perseverance Rover</strong> — NASA's Perseverance rover uses AI to navigate the surface of Mars autonomously.</div>
+      </div>
+    </div>
+
+    <!-- Q14 -->
+    <div class="question-card" id="qA14">
+      <div class="q-number">Q14.</div>
+      <div class="q-body">
+        <div class="q-text">When you say "Hey Siri, play some music" — which branch of AI is being used?</div>
+        <div class="options">
+          <button class="opt-btn" onclick="mcq('qA14','a','b')">A) Computer Vision</button>
+          <button class="opt-btn" onclick="mcq('qA14','b','b')">B) NLP (Natural Language Processing)</button>
+          <button class="opt-btn" onclick="mcq('qA14','c','b')">C) Robotics</button>
+          <button class="opt-btn" onclick="mcq('qA14','d','b')">D) Expert System</button>
+        </div>
+        <div class="q-answer" id="qA14-ans">✅ <strong>B) NLP (Natural Language Processing)</strong> — Siri understands your spoken language, which is the job of Natural Language Processing.</div>
+      </div>
+    </div>
+
+    <!-- Q15 -->
+    <div class="question-card" id="qA15">
+      <div class="q-number">Q15.</div>
+      <div class="q-body">
+        <div class="q-text">Which washing machine feature uses Fuzzy Logic?</div>
+        <div class="options">
+          <button class="opt-btn" onclick="mcq('qA15','a','b')">A) Timer display</button>
+          <button class="opt-btn" onclick="mcq('qA15','b','b')">B) Automatically detecting how dirty clothes are</button>
+          <button class="opt-btn" onclick="mcq('qA15','c','b')">C) Water pump motor</button>
+          <button class="opt-btn" onclick="mcq('qA15','d','b')">D) The drum rotation</button>
+        </div>
+        <div class="q-answer" id="qA15-ans">✅ <strong>B) Automatically detecting how dirty clothes are</strong> — Fuzzy Logic lets the machine make intelligent decisions about how dirty the clothes are and adjust the wash cycle.</div>
+      </div>
+    </div>
+
+    <!-- Q16 -->
+    <div class="question-card" id="qA16">
+      <div class="q-number">Q16.</div>
+      <div class="q-body">
+        <div class="q-text">Netflix recommending movies you might like is an example of:</div>
+        <div class="options">
+          <button class="opt-btn" onclick="mcq('qA16','a','b')">A) Computer Vision</button>
+          <button class="opt-btn" onclick="mcq('qA16','b','b')">B) Machine Learning</button>
+          <button class="opt-btn" onclick="mcq('qA16','c','b')">C) Robotics</button>
+          <button class="opt-btn" onclick="mcq('qA16','d','b')">D) Fuzzy Logic</button>
+        </div>
+        <div class="q-answer" id="qA16-ans">✅ <strong>B) Machine Learning</strong> — Netflix uses ML algorithms to analyze your watch history and recommend content you're likely to enjoy.</div>
+      </div>
+    </div>
+
+    <!-- Q17 -->
+    <div class="question-card" id="qA17">
+      <div class="q-number">Q17.</div>
+      <div class="q-body">
+        <div class="q-text">MYCIN is a famous example of which AI branch?</div>
+        <div class="options">
+          <button class="opt-btn" onclick="mcq('qA17','a','c')">A) Robotics</button>
+          <button class="opt-btn" onclick="mcq('qA17','b','c')">B) NLP</button>
+          <button class="opt-btn" onclick="mcq('qA17','c','c')">C) Expert System</button>
+          <button class="opt-btn" onclick="mcq('qA17','d','c')">D) Deep Learning</button>
+        </div>
+        <div class="q-answer" id="qA17-ans">✅ <strong>C) Expert System</strong> — MYCIN was an early expert system developed at Stanford University to diagnose bacterial infections and recommend antibiotics.</div>
+      </div>
+    </div>
+
+    <!-- Q18 -->
+    <div class="question-card" id="qA18">
+      <div class="q-number">Q18.</div>
+      <div class="q-body">
+        <div class="q-text">The "Turing Test" was proposed to check if a machine can:</div>
+        <div class="options">
+          <button class="opt-btn" onclick="mcq('qA18','a','b')">A) Beat humans in chess</button>
+          <button class="opt-btn" onclick="mcq('qA18','b','b')">B) Think and converse like a human</button>
+          <button class="opt-btn" onclick="mcq('qA18','c','b')">C) See images</button>
+          <button class="opt-btn" onclick="mcq('qA18','d','b')">D) Build robots</button>
+        </div>
+        <div class="q-answer" id="qA18-ans">✅ <strong>B) Think and converse like a human</strong> — Alan Turing's test checks if a machine's responses are indistinguishable from a human's in a conversation.</div>
+      </div>
+    </div>
+
+    <!-- Q19 -->
+    <div class="question-card" id="qA19">
+      <div class="q-number">Q19.</div>
+      <div class="q-body">
+        <div class="q-text">In Reinforcement Learning, the AI agent receives a ______ for correct actions:</div>
+        <div class="options">
+          <button class="opt-btn" onclick="mcq('qA19','a','b')">A) Penalty</button>
+          <button class="opt-btn" onclick="mcq('qA19','b','b')">B) Reward</button>
+          <button class="opt-btn" onclick="mcq('qA19','c','b')">C) Label</button>
+          <button class="opt-btn" onclick="mcq('qA19','d','b')">D) Dataset</button>
+        </div>
+        <div class="q-answer" id="qA19-ans">✅ <strong>B) Reward</strong> — Reinforcement Learning is based on the reward-penalty system. Correct actions earn rewards, incorrect ones earn penalties.</div>
+      </div>
+    </div>
+
+    <!-- Q20 -->
+    <div class="question-card" id="qA20">
+      <div class="q-number">Q20.</div>
+      <div class="q-body">
+        <div class="q-text">Which of these is NOT a concern related to AI?</div>
+        <div class="options">
+          <button class="opt-btn" onclick="mcq('qA20','a','c')">A) Job loss due to automation</button>
+          <button class="opt-btn" onclick="mcq('qA20','b','c')">B) Privacy violations</button>
+          <button class="opt-btn" onclick="mcq('qA20','c','c')">C) AI helping doctors detect cancer early</button>
+          <button class="opt-btn" onclick="mcq('qA20','d','c')">D) Deepfake videos</button>
+        </div>
+        <div class="q-answer" id="qA20-ans">✅ <strong>C) AI helping doctors detect cancer early</strong> — This is a benefit of AI, not a concern. It saves lives by identifying diseases at an early stage.</div>
+      </div>
+    </div>
+
+  </section><!-- end Section A -->
+
+
+  <!-- ============================================================
+       SECTION B — TRUE OR FALSE
+       ============================================================ -->
+  <section class="ws-section" id="sectionB">
+    <div class="section-header">
+      <div class="section-icon">🅑</div>
+      <div>
+        <h2>Section B — True or False</h2>
+        <p>Write TRUE or FALSE for each statement. (1 mark each · 15 marks)</p>
+      </div>
+      <div class="section-score" id="scoreB">0/15</div>
+    </div>
+
+    <div class="tf-grid">
+
+      <div class="tf-card" id="tfB1">
+        <div class="tf-q">1. AI was first introduced in the year 2000.</div>
+        <div class="tf-btns">
+          <button class="tf-btn" onclick="tfAnswer('tfB1','true','false')">TRUE</button>
+          <button class="tf-btn" onclick="tfAnswer('tfB1','false','false')">FALSE</button>
+        </div>
+        <div class="tf-ans" id="tfB1-ans">❌ <strong>FALSE</strong> — The term "AI" was coined by John McCarthy in <strong>1956</strong> at the Dartmouth Conference.</div>
+      </div>
+
+      <div class="tf-card" id="tfB2">
+        <div class="tf-q">2. ChatGPT is an example of Artificial Intelligence.</div>
+        <div class="tf-btns">
+          <button class="tf-btn" onclick="tfAnswer('tfB2','true','true')">TRUE</button>
+          <button class="tf-btn" onclick="tfAnswer('tfB2','false','true')">FALSE</button>
+        </div>
+        <div class="tf-ans" id="tfB2-ans">✅ <strong>TRUE</strong> — ChatGPT is a large language model powered by AI, specifically using deep learning techniques.</div>
+      </div>
+
+      <div class="tf-card" id="tfB3">
+        <div class="tf-q">3. In Unsupervised Learning, data is given with labels.</div>
+        <div class="tf-btns">
+          <button class="tf-btn" onclick="tfAnswer('tfB3','true','false')">TRUE</button>
+          <button class="tf-btn" onclick="tfAnswer('tfB3','false','false')">FALSE</button>
+        </div>
+        <div class="tf-ans" id="tfB3-ans">❌ <strong>FALSE</strong> — In Unsupervised Learning, the data has NO labels. The AI finds patterns on its own.</div>
+      </div>
+
+      <div class="tf-card" id="tfB4">
+        <div class="tf-q">4. Self-driving cars use Computer Vision to see the road.</div>
+        <div class="tf-btns">
+          <button class="tf-btn" onclick="tfAnswer('tfB4','true','true')">TRUE</button>
+          <button class="tf-btn" onclick="tfAnswer('tfB4','false','true')">FALSE</button>
+        </div>
+        <div class="tf-ans" id="tfB4-ans">✅ <strong>TRUE</strong> — Self-driving cars use cameras and Computer Vision AI to detect lanes, pedestrians, signs, and other vehicles.</div>
+      </div>
+
+      <div class="tf-card" id="tfB5">
+        <div class="tf-q">5. Deep Learning is completely unrelated to Machine Learning.</div>
+        <div class="tf-btns">
+          <button class="tf-btn" onclick="tfAnswer('tfB5','true','false')">TRUE</button>
+          <button class="tf-btn" onclick="tfAnswer('tfB5','false','false')">FALSE</button>
+        </div>
+        <div class="tf-ans" id="tfB5-ans">❌ <strong>FALSE</strong> — Deep Learning is actually a subset (part) of Machine Learning that uses Neural Networks.</div>
+      </div>
+
+      <div class="tf-card" id="tfB6">
+        <div class="tf-q">6. Robots in factories can work 24 hours a day without rest.</div>
+        <div class="tf-btns">
+          <button class="tf-btn" onclick="tfAnswer('tfB6','true','true')">TRUE</button>
+          <button class="tf-btn" onclick="tfAnswer('tfB6','false','true')">FALSE</button>
+        </div>
+        <div class="tf-ans" id="tfB6-ans">✅ <strong>TRUE</strong> — Industrial robots can operate continuously without fatigue, breaks, or sleep, making them very efficient.</div>
+      </div>
+
+      <div class="tf-card" id="tfB7">
+        <div class="tf-q">7. Fuzzy Logic can only process values of 0 or 1.</div>
+        <div class="tf-btns">
+          <button class="tf-btn" onclick="tfAnswer('tfB7','true','false')">TRUE</button>
+          <button class="tf-btn" onclick="tfAnswer('tfB7','false','false')">FALSE</button>
+        </div>
+        <div class="tf-ans" id="tfB7-ans">❌ <strong>FALSE</strong> — Fuzzy Logic processes values between 0 and 1 (e.g., 0.3, 0.7), allowing for partial truths unlike binary logic.</div>
+      </div>
+
+      <div class="tf-card" id="tfB8">
+        <div class="tf-q">8. Gmail uses AI to filter spam emails.</div>
+        <div class="tf-btns">
+          <button class="tf-btn" onclick="tfAnswer('tfB8','true','true')">TRUE</button>
+          <button class="tf-btn" onclick="tfAnswer('tfB8','false','true')">FALSE</button>
+        </div>
+        <div class="tf-ans" id="tfB8-ans">✅ <strong>TRUE</strong> — Gmail uses Machine Learning algorithms to automatically identify and filter spam emails into a separate folder.</div>
+      </div>
+
+      <div class="tf-card" id="tfB9">
+        <div class="tf-q">9. A Neural Network is inspired by the human heart.</div>
+        <div class="tf-btns">
+          <button class="tf-btn" onclick="tfAnswer('tfB9','true','false')">TRUE</button>
+          <button class="tf-btn" onclick="tfAnswer('tfB9','false','false')">FALSE</button>
+        </div>
+        <div class="tf-ans" id="tfB9-ans">❌ <strong>FALSE</strong> — A Neural Network is inspired by the human <strong>brain</strong> and its network of neurons (nerve cells).</div>
+      </div>
+
+      <div class="tf-card" id="tfB10">
+        <div class="tf-q">10. The Perseverance Rover on Mars uses AI to navigate.</div>
+        <div class="tf-btns">
+          <button class="tf-btn" onclick="tfAnswer('tfB10','true','true')">TRUE</button>
+          <button class="tf-btn" onclick="tfAnswer('tfB10','false','true')">FALSE</button>
+        </div>
+        <div class="tf-ans" id="tfB10-ans">✅ <strong>TRUE</strong> — NASA's Perseverance uses AI to make autonomous navigation decisions since radio signals from Earth take up to 24 minutes.</div>
+      </div>
+
+      <div class="tf-card" id="tfB11">
+        <div class="tf-q">11. Alan Turing proposed the famous "Turing Test."</div>
+        <div class="tf-btns">
+          <button class="tf-btn" onclick="tfAnswer('tfB11','true','true')">TRUE</button>
+          <button class="tf-btn" onclick="tfAnswer('tfB11','false','true')">FALSE</button>
+        </div>
+        <div class="tf-ans" id="tfB11-ans">✅ <strong>TRUE</strong> — Alan Turing proposed the Turing Test in 1950 to evaluate whether a machine's intelligence is indistinguishable from a human's.</div>
+      </div>
+
+      <div class="tf-card" id="tfB12">
+        <div class="tf-q">12. Deepfakes are a positive use of AI.</div>
+        <div class="tf-btns">
+          <button class="tf-btn" onclick="tfAnswer('tfB12','true','false')">TRUE</button>
+          <button class="tf-btn" onclick="tfAnswer('tfB12','false','false')">FALSE</button>
+        </div>
+        <div class="tf-ans" id="tfB12-ans">❌ <strong>FALSE</strong> — Deepfakes are AI-generated fake videos that look real. They are considered a serious ethical concern as they can spread misinformation.</div>
+      </div>
+
+      <div class="tf-card" id="tfB13">
+        <div class="tf-q">13. Expert Systems can replace human specialists completely.</div>
+        <div class="tf-btns">
+          <button class="tf-btn" onclick="tfAnswer('tfB13','true','false')">TRUE</button>
+          <button class="tf-btn" onclick="tfAnswer('tfB13','false','false')">FALSE</button>
+        </div>
+        <div class="tf-ans" id="tfB13-ans">❌ <strong>FALSE</strong> — Expert Systems assist and support human specialists but cannot fully replace them, especially for complex or new situations.</div>
+      </div>
+
+      <div class="tf-card" id="tfB14">
+        <div class="tf-q">14. AlphaGo is an AI that plays the board game "Go."</div>
+        <div class="tf-btns">
+          <button class="tf-btn" onclick="tfAnswer('tfB14','true','true')">TRUE</button>
+          <button class="tf-btn" onclick="tfAnswer('tfB14','false','true')">FALSE</button>
+        </div>
+        <div class="tf-ans" id="tfB14-ans">✅ <strong>TRUE</strong> — Google DeepMind's AlphaGo used Reinforcement Learning to master the ancient board game Go and defeated world champion Lee Sedol in 2016.</div>
+      </div>
+
+      <div class="tf-card" id="tfB15">
+        <div class="tf-q">15. AI can help detect diseases by analyzing medical images.</div>
+        <div class="tf-btns">
+          <button class="tf-btn" onclick="tfAnswer('tfB15','true','true')">TRUE</button>
+          <button class="tf-btn" onclick="tfAnswer('tfB15','false','true')">FALSE</button>
+        </div>
+        <div class="tf-ans" id="tfB15-ans">✅ <strong>TRUE</strong> — AI powered by Computer Vision and Deep Learning can analyze X-rays, MRIs, and CT scans to detect tumors and other conditions.</div>
+      </div>
+
+    </div>
+  </section><!-- end Section B -->
+
+
+  <!-- ============================================================
+       SECTION C — FILL IN THE BLANKS
+       ============================================================ -->
+  <section class="ws-section" id="sectionC">
+    <div class="section-header">
+      <div class="section-icon">🅒</div>
+      <div>
+        <h2>Section C — Fill in the Blanks</h2>
+        <p>Fill in the correct word/phrase. (1 mark each · 15 marks)</p>
+      </div>
+    </div>
+
+    <div class="fill-list">
+
+      <div class="fill-item">
+        <span class="fill-num">1.</span>
+        <span class="fill-text">The full form of AI is <span class="blank" onclick="revealBlank(this,'Artificial Intelligence')">______________</span>.</span>
+      </div>
+
+      <div class="fill-item">
+        <span class="fill-num">2.</span>
+        <span class="fill-text">The term "Artificial Intelligence" was first used by <span class="blank" onclick="revealBlank(this,'John McCarthy')">______________</span> in 1956.</span>
+      </div>
+
+      <div class="fill-item">
+        <span class="fill-num">3.</span>
+        <span class="fill-text"><span class="blank" onclick="revealBlank(this,'Machine Learning')">______________</span> is a branch of AI where computers learn from data.</span>
+      </div>
+
+      <div class="fill-item">
+        <span class="fill-num">4.</span>
+        <span class="fill-text">In <span class="blank" onclick="revealBlank(this,'Supervised Learning')">______________</span>, the training data is labeled with correct answers.</span>
+      </div>
+
+      <div class="fill-item">
+        <span class="fill-num">5.</span>
+        <span class="fill-text">NLP stands for <span class="blank" onclick="revealBlank(this,'Natural Language Processing')">______________</span>.</span>
+      </div>
+
+      <div class="fill-item">
+        <span class="fill-num">6.</span>
+        <span class="fill-text"><span class="blank" onclick="revealBlank(this,'Computer Vision')">______________</span> allows computers to understand and interpret images and videos.</span>
+      </div>
+
+      <div class="fill-item">
+        <span class="fill-num">7.</span>
+        <span class="fill-text">Deep Learning uses structures called <span class="blank" onclick="revealBlank(this,'Neural Networks')">______________</span>, inspired by the human brain.</span>
+      </div>
+
+      <div class="fill-item">
+        <span class="fill-num">8.</span>
+        <span class="fill-text">In Reinforcement Learning, a correct action results in a <span class="blank" onclick="revealBlank(this,'reward')">______________</span>.</span>
+      </div>
+
+      <div class="fill-item">
+        <span class="fill-num">9.</span>
+        <span class="fill-text"><span class="blank" onclick="revealBlank(this,'Fuzzy Logic')">______________</span> is a type of AI that handles degrees of truth between 0 and 1.</span>
+      </div>
+
+      <div class="fill-item">
+        <span class="fill-num">10.</span>
+        <span class="fill-text">An <span class="blank" onclick="revealBlank(this,'Expert System')">______________</span> mimics the knowledge of a human specialist to give advice.</span>
+      </div>
+
+      <div class="fill-item">
+        <span class="fill-num">11.</span>
+        <span class="fill-text">IBM's AI chess program <span class="blank" onclick="revealBlank(this,'Deep Blue')">______________</span> defeated Garry Kasparov in 1997.</span>
+      </div>
+
+      <div class="fill-item">
+        <span class="fill-num">12.</span>
+        <span class="fill-text">The branch of AI that creates and controls machines in the physical world is called <span class="blank" onclick="revealBlank(this,'Robotics')">______________</span>.</span>
+      </div>
+
+      <div class="fill-item">
+        <span class="fill-num">13.</span>
+        <span class="fill-text">Google Translate is an example of <span class="blank" onclick="revealBlank(this,'NLP / Natural Language Processing')">______________</span>.</span>
+      </div>
+
+      <div class="fill-item">
+        <span class="fill-num">14.</span>
+        <span class="fill-text">NASA's Mars rover <span class="blank" onclick="revealBlank(this,'Perseverance')">______________</span> uses AI to navigate the planet's surface.</span>
+      </div>
+
+      <div class="fill-item">
+        <span class="fill-num">15.</span>
+        <span class="fill-text">Alan Turing's famous test to check if a machine can think like a human is called the <span class="blank" onclick="revealBlank(this,'Turing Test')">______________</span>.</span>
+      </div>
+
+    </div>
+    <div class="fill-hint">👆 Click on any blank to reveal the answer!</div>
+  </section><!-- end Section C -->
+
+
+  <!-- ============================================================
+       SECTION D — MATCH THE FOLLOWING
+       ============================================================ -->
+  <section class="ws-section" id="sectionD">
+    <div class="section-header">
+      <div class="section-icon">🅓</div>
+      <div>
+        <h2>Section D — Match the Following</h2>
+        <p>Draw lines matching Column A to Column B. (1 mark each · 10 marks)</p>
+      </div>
+    </div>
+
+    <div class="match-container">
+      <div class="match-col">
+        <div class="match-header">Column A</div>
+        <div class="match-item col-a" data-id="1" onclick="matchSelect('col-a','1')">🗣️ Google Translate</div>
+        <div class="match-item col-a" data-id="2" onclick="matchSelect('col-a','2')">🧠 Netflix Recommendations</div>
+        <div class="match-item col-a" data-id="3" onclick="matchSelect('col-a','3')">📷 Face Unlock Phone</div>
+        <div class="match-item col-a" data-id="4" onclick="matchSelect('col-a','4')">♟️ AlphaGo</div>
+        <div class="match-item col-a" data-id="5" onclick="matchSelect('col-a','5')">🩺 MYCIN System</div>
+        <div class="match-item col-a" data-id="6" onclick="matchSelect('col-a','6')">🌀 Washing Machine (auto-cycle)</div>
+        <div class="match-item col-a" data-id="7" onclick="matchSelect('col-a','7')">🤸 Atlas Robot</div>
+        <div class="match-item col-a" data-id="8" onclick="matchSelect('col-a','8')">📧 Gmail Spam Filter</div>
+        <div class="match-item col-a" data-id="9" onclick="matchSelect('col-a','9')">🚗 Tesla Autopilot</div>
+        <div class="match-item col-a" data-id="10" onclick="matchSelect('col-a','10')">🎨 DALL·E Image Generator</div>
+      </div>
+      <div class="match-col">
+        <div class="match-header">Column B</div>
+        <div class="match-item col-b" data-id="3" onclick="matchSelect('col-b','3')">Computer Vision</div>
+        <div class="match-item col-b" data-id="8" onclick="matchSelect('col-b','8')">Machine Learning (Supervised)</div>
+        <div class="match-item col-b" data-id="10" onclick="matchSelect('col-b','10')">Deep Learning (Generative AI)</div>
+        <div class="match-item col-b" data-id="1" onclick="matchSelect('col-b','1')">Natural Language Processing</div>
+        <div class="match-item col-b" data-id="5" onclick="matchSelect('col-b','5')">Expert System</div>
+        <div class="match-item col-b" data-id="2" onclick="matchSelect('col-b','2')">ML – Recommendation System</div>
+        <div class="match-item col-b" data-id="7" onclick="matchSelect('col-b','7')">Robotics (AI-powered)</div>
+        <div class="match-item col-b" data-id="6" onclick="matchSelect('col-b','6')">Fuzzy Logic</div>
+        <div class="match-item col-b" data-id="9" onclick="matchSelect('col-b','9')">Computer Vision (Self-Driving)</div>
+        <div class="match-item col-b" data-id="4" onclick="matchSelect('col-b','4')">Reinforcement Learning</div>
+      </div>
+    </div>
+    <div class="match-answer-key">
+      <h4>📋 Answer Key (click to reveal)</h4>
+      <button class="reveal-btn" onclick="revealMatchKey()">Show Answers</button>
+      <div class="match-key-grid" id="matchKey" style="display:none">
+        <div class="key-item">🗣️ Google Translate → <strong>NLP</strong></div>
+        <div class="key-item">🧠 Netflix → <strong>ML Recommendation</strong></div>
+        <div class="key-item">📷 Face Unlock → <strong>Computer Vision</strong></div>
+        <div class="key-item">♟️ AlphaGo → <strong>Reinforcement Learning</strong></div>
+        <div class="key-item">🩺 MYCIN → <strong>Expert System</strong></div>
+        <div class="key-item">🌀 Washing Machine → <strong>Fuzzy Logic</strong></div>
+        <div class="key-item">🤸 Atlas Robot → <strong>Robotics</strong></div>
+        <div class="key-item">📧 Gmail Spam → <strong>ML Supervised</strong></div>
+        <div class="key-item">🚗 Tesla Autopilot → <strong>Computer Vision</strong></div>
+        <div class="key-item">🎨 DALL·E → <strong>Deep Learning (Generative)</strong></div>
+      </div>
+    </div>
+  </section><!-- end Section D -->
+
+
+  <!-- ============================================================
+       SECTION E — SHORT ANSWER QUESTIONS
+       ============================================================ -->
+  <section class="ws-section" id="sectionE">
+    <div class="section-header">
+      <div class="section-icon">🅔</div>
+      <div>
+        <h2>Section E — Short Answer Questions</h2>
+        <p>Answer in 2–4 sentences. (2 marks each · 10 marks)</p>
+      </div>
+    </div>
+
+    <div class="sa-list">
+
+      <div class="sa-card">
+        <div class="sa-q">
+          <span class="sa-num">Q1.</span>
+          What is Artificial Intelligence? Give one example.
+        </div>
+        <textarea class="sa-textarea" placeholder="Write your answer here..."></textarea>
+        <button class="show-ans-btn" onclick="toggleSA(this)">Show Model Answer</button>
+        <div class="sa-model-ans">
+          <strong>Model Answer:</strong> Artificial Intelligence (AI) is the ability of a computer or machine to perform tasks that normally require human intelligence, such as thinking, learning, problem-solving, and understanding language. <em>Example:</em> Siri (Apple's voice assistant) understands spoken English and answers questions — this requires AI to process human language.
+        </div>
+      </div>
+
+      <div class="sa-card">
+        <div class="sa-q">
+          <span class="sa-num">Q2.</span>
+          What is Machine Learning? How is it different from traditional programming?
+        </div>
+        <textarea class="sa-textarea" placeholder="Write your answer here..."></textarea>
+        <button class="show-ans-btn" onclick="toggleSA(this)">Show Model Answer</button>
+        <div class="sa-model-ans">
+          <strong>Model Answer:</strong> Machine Learning (ML) is a branch of AI where computers learn patterns from data and improve automatically without being explicitly programmed. In traditional programming, a programmer writes every rule step by step. In ML, the machine figures out the rules by itself by studying many examples (data).
+        </div>
+      </div>
+
+      <div class="sa-card">
+        <div class="sa-q">
+          <span class="sa-num">Q3.</span>
+          What is Natural Language Processing (NLP)? Give two real-life examples.
+        </div>
+        <textarea class="sa-textarea" placeholder="Write your answer here..."></textarea>
+        <button class="show-ans-btn" onclick="toggleSA(this)">Show Model Answer</button>
+        <div class="sa-model-ans">
+          <strong>Model Answer:</strong> Natural Language Processing (NLP) is a branch of AI that helps computers understand, read, and respond to human language (like English, Hindi, etc.). <em>Examples:</em> (1) Google Translate converts text from one language to another. (2) ChatGPT understands your questions and generates human-like answers in a conversation.
+        </div>
+      </div>
+
+      <div class="sa-card">
+        <div class="sa-q">
+          <span class="sa-num">Q4.</span>
+          What is Computer Vision? Name one industry where it is used and explain how.
+        </div>
+        <textarea class="sa-textarea" placeholder="Write your answer here..."></textarea>
+        <button class="show-ans-btn" onclick="toggleSA(this)">Show Model Answer</button>
+        <div class="sa-model-ans">
+          <strong>Model Answer:</strong> Computer Vision is a branch of AI that enables computers to "see" and interpret images and videos, just like the human eye and brain work together. <em>Industry Example — Healthcare:</em> AI analyzes X-ray and MRI images to detect tumors, fractures, or diseases, often more accurately and faster than human doctors.
+        </div>
+      </div>
+
+      <div class="sa-card">
+        <div class="sa-q">
+          <span class="sa-num">Q5.</span>
+          Mention any two benefits and two concerns about Artificial Intelligence.
+        </div>
+        <textarea class="sa-textarea" placeholder="Write your answer here..."></textarea>
+        <button class="show-ans-btn" onclick="toggleSA(this)">Show Model Answer</button>
+        <div class="sa-model-ans">
+          <strong>Model Answer:</strong><br>
+          <em>Benefits:</em> (1) AI can save lives by detecting diseases early through medical image analysis. (2) AI makes education personalized — apps like Duolingo adjust lessons to each student's level.<br>
+          <em>Concerns:</em> (1) AI may cause job losses as machines automate tasks previously done by humans. (2) Privacy is threatened since AI can track and analyze people's data and behaviour.
+        </div>
+      </div>
+
+    </div>
+  </section><!-- end Section E -->
+
+
+  <!-- ============================================================
+       SECTION F — LONG ANSWER / DEFINITIONS REVISION
+       ============================================================ -->
+  <section class="ws-section" id="sectionF">
+    <div class="section-header">
+      <div class="section-icon">🅕</div>
+      <div>
+        <h2>Section F — Definitions Flashcards</h2>
+        <p>Click each card to reveal the full definition. (Revision Exercise)</p>
+      </div>
+    </div>
+
+    <div class="flash-grid">
+
+      <div class="flash-card" onclick="flipCard(this)">
+        <div class="flash-front">🤖<br><strong>Artificial Intelligence</strong><br><small>Click to reveal definition</small></div>
+        <div class="flash-back">The ability of a machine or computer to perform tasks that normally require human intelligence — such as learning, reasoning, problem-solving, and understanding language.</div>
+      </div>
+
+      <div class="flash-card" onclick="flipCard(this)">
+        <div class="flash-front">🧠<br><strong>Machine Learning</strong><br><small>Click to reveal definition</small></div>
+        <div class="flash-back">A branch of AI where computers learn from data and experience without being explicitly programmed. It identifies patterns and makes decisions automatically.</div>
+      </div>
+
+      <div class="flash-card" onclick="flipCard(this)">
+        <div class="flash-front">🗣️<br><strong>NLP</strong><br><small>Click to reveal definition</small></div>
+        <div class="flash-back">Natural Language Processing is a branch of AI that helps computers understand, read, interpret, and generate human language (English, Hindi, etc.).</div>
+      </div>
+
+      <div class="flash-card" onclick="flipCard(this)">
+        <div class="flash-front">👁️<br><strong>Computer Vision</strong><br><small>Click to reveal definition</small></div>
+        <div class="flash-back">A branch of AI that enables computers to see and understand images, photos, and videos — detecting objects, faces, text, and more from visual data.</div>
+      </div>
+
+      <div class="flash-card" onclick="flipCard(this)">
+        <div class="flash-front">🦾<br><strong>Robotics</strong><br><small>Click to reveal definition</small></div>
+        <div class="flash-back">A field combining AI with mechanical engineering to design, build, and program intelligent machines (robots) that can perform physical tasks in the real world.</div>
+      </div>
+
+      <div class="flash-card" onclick="flipCard(this)">
+        <div class="flash-front">🔬<br><strong>Deep Learning</strong><br><small>Click to reveal definition</small></div>
+        <div class="flash-back">A subset of ML that uses multi-layered Artificial Neural Networks — modeled after the human brain — to learn very complex patterns from huge amounts of data.</div>
+      </div>
+
+      <div class="flash-card" onclick="flipCard(this)">
+        <div class="flash-front">💡<br><strong>Expert System</strong><br><small>Click to reveal definition</small></div>
+        <div class="flash-back">An AI program that simulates the knowledge and decision-making skills of a human expert in a specific domain, using a knowledge base and a set of IF-THEN rules.</div>
+      </div>
+
+      <div class="flash-card" onclick="flipCard(this)">
+        <div class="flash-front">🎯<br><strong>Fuzzy Logic</strong><br><small>Click to reveal definition</small></div>
+        <div class="flash-back">A form of AI that handles partial truths and uncertainty by allowing values between 0 (completely false) and 1 (completely true), unlike binary true/false logic.</div>
+      </div>
+
+      <div class="flash-card" onclick="flipCard(this)">
+        <div class="flash-front">🕹️<br><strong>Reinforcement Learning</strong><br><small>Click to reveal definition</small></div>
+        <div class="flash-back">A type of ML where an AI agent learns by interacting with its environment — receiving rewards for correct actions and penalties for wrong ones, improving over time.</div>
+      </div>
+
+      <div class="flash-card" onclick="flipCard(this)">
+        <div class="flash-front">👩‍🏫<br><strong>Supervised Learning</strong><br><small>Click to reveal definition</small></div>
+        <div class="flash-back">A type of ML where the model is trained on labeled data — each input has a corresponding correct output — so the machine learns to map inputs to correct answers.</div>
+      </div>
+
+      <div class="flash-card" onclick="flipCard(this)">
+        <div class="flash-front">🔍<br><strong>Unsupervised Learning</strong><br><small>Click to reveal definition</small></div>
+        <div class="flash-back">A type of ML where the model finds hidden patterns and groupings in unlabeled data without any guidance or pre-defined answers from a teacher.</div>
+      </div>
+
+      <div class="flash-card" onclick="flipCard(this)">
+        <div class="flash-front">🏆<br><strong>Turing Test</strong><br><small>Click to reveal definition</small></div>
+        <div class="flash-back">Proposed by Alan Turing in 1950, it is a test that evaluates whether a machine's responses are indistinguishable from those of a human in a conversation.</div>
+      </div>
+
+    </div>
+  </section><!-- end Section F -->
+
+
+  <!-- ============================================================
+       ANSWER KEY SUMMARY TABLE
+       ============================================================ -->
+  <section class="ws-section" id="sectionKey">
+    <div class="section-header">
+      <div class="section-icon">🔑</div>
+      <div>
+        <h2>Quick Answer Key — Sections A &amp; B</h2>
+        <p>For teacher reference / self-checking</p>
+      </div>
+      <button class="reveal-btn" onclick="toggleKey()">Show / Hide</button>
+    </div>
+    <div id="keyTable" style="display:none">
+      <div class="key-table-wrap">
+        <table class="key-table">
+          <thead>
+            <tr><th>Q</th><th>Sec A (MCQ)</th><th>Q</th><th>Sec B (T/F)</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>1</td><td>B</td><td>1</td><td>FALSE</td></tr>
+            <tr><td>2</td><td>B</td><td>2</td><td>TRUE</td></tr>
+            <tr><td>3</td><td>C</td><td>3</td><td>FALSE</td></tr>
+            <tr><td>4</td><td>C</td><td>4</td><td>TRUE</td></tr>
+            <tr><td>5</td><td>A</td><td>5</td><td>FALSE</td></tr>
+            <tr><td>6</td><td>A</td><td>6</td><td>TRUE</td></tr>
+            <tr><td>7</td><td>B</td><td>7</td><td>FALSE</td></tr>
+            <tr><td>8</td><td>C</td><td>8</td><td>TRUE</td></tr>
+            <tr><td>9</td><td>B</td><td>9</td><td>FALSE</td></tr>
+            <tr><td>10</td><td>B</td><td>10</td><td>TRUE</td></tr>
+            <tr><td>11</td><td>C</td><td>11</td><td>TRUE</td></tr>
+            <tr><td>12</td><td>B</td><td>12</td><td>FALSE</td></tr>
+            <tr><td>13</td><td>C</td><td>13</td><td>FALSE</td></tr>
+            <tr><td>14</td><td>B</td><td>14</td><td>TRUE</td></tr>
+            <tr><td>15</td><td>B</td><td>15</td><td>TRUE</td></tr>
+            <tr><td>16</td><td>B</td><td colspan="2">—</td></tr>
+            <tr><td>17</td><td>C</td><td colspan="2">—</td></tr>
+            <tr><td>18</td><td>B</td><td colspan="2">—</td></tr>
+            <tr><td>19</td><td>B</td><td colspan="2">—</td></tr>
+            <tr><td>20</td><td>C</td><td colspan="2">—</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- Footer -->
+<footer class="ws-footer">
+  <div class="footer-inner">
+    <div class="footer-school">
+      <span>🏫</span>
+      <div>
+        <strong>Notre Dame Academy NTPC Salakati</strong>
+        <span>Artificial Intelligence Worksheet · Class 8</span>
+      </div>
+    </div>
+    <div class="footer-teacher">
+      <span>👨‍🏫</span>
+      <div>
+        <strong>Biju Barman</strong>
+        <span>PRT Computer</span>
+      </div>
+    </div>
+    <a href="index.html" class="footer-link">← Back to Presentation</a>
+  </div>
+</footer>
+
+<script src="worksheet.js"></script>
+</body>
+</html>

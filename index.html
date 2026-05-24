@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Introduction to Artificial Intelligence | Class 8</title>
+  <meta name="description" content="Learn about Artificial Intelligence, its branches, and real-world examples. A comprehensive guide for Class 8 students." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- Floating particles background -->
+<div class="particles" id="particles"></div>
+
+<!-- Navigation -->
+<nav class="nav" id="nav">
+  <div class="nav-brand">
+    <span class="nav-icon">🤖</span>
+    <span>AI for Students</span>
+  </div>
+  <div class="nav-teacher">
+    <span class="teacher-icon">👨‍🏫</span>
+    <span class="teacher-name">Biju Barman</span>
+    <span class="teacher-school">Notre Dame Academy NTPC Salakati</span>
+  </div>
+  <div class="nav-controls">
+    <span class="slide-counter" id="slideCounter">1 / 20</span>
+    <button class="nav-btn" id="prevBtn" onclick="changeSlide(-1)">&#8592;</button>
+    <button class="nav-btn" id="nextBtn" onclick="changeSlide(1)">&#8594;</button>
+  </div>
+  <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+</nav>
+
+<!-- Slides Container -->
+<div class="slides-wrapper" id="slidesWrapper">
+
+  <!-- ===== SLIDE 1: TITLE ===== -->
+  <div class="slide slide-title active" id="slide-1">
+    <div class="slide-content center-content">
+      <div class="floating-robot">🤖</div>
+      <div class="title-badge">Class 8 | Computer Science</div>
+      <h1 class="main-title">Artificial <span class="gradient-text">Intelligence</span></h1>
+      <p class="subtitle">Understanding the Technology Shaping Our Future</p>
+      <div class="title-chips">
+        <span class="chip">🧠 Machine Learning</span>
+        <span class="chip">👁️ Computer Vision</span>
+        <span class="chip">💬 NLP</span>
+        <span class="chip">🤖 Robotics</span>
+      </div>
+      <div class="teacher-card">
+        <div class="teacher-card-avatar">👨‍🏫</div>
+        <div class="teacher-card-info">
+          <div class="teacher-card-name">Biju Barman</div>
+          <div class="teacher-card-role">PRT Computer</div>
+          <div class="teacher-card-school">Notre Dame Academy NTPC Salakati</div>
+        </div>
+      </div>
+      <button class="start-btn" onclick="changeSlide(1)">Start Learning →</button>
+      <a href="worksheet.html" class="ws-link-btn">📝 Open Worksheet</a>
+      <a href="teachable-machine.html" class="ws-link-btn" style="border-color:rgba(52,168,83,0.5);color:#34a853;">🤖 Teachable Machine</a>
+      <a href="alexa-ai.html" class="ws-link-btn" style="border-color:rgba(0,173,239,0.5);color:#00adef;">📢 How Alexa Works</a>
+    </div>
+    <div class="slide-number">01</div>
+  </div>
+
+  <!-- ===== SLIDE 2: WHAT IS AI? ===== -->
+  <div class="slide slide-blue" id="slide-2">
+    <div class="slide-content">
+      <div class="slide-header">
+        <div class="slide-tag">Introduction</div>
+        <h2>What is Artificial Intelligence?</h2>
+      </div>
+      <div class="definition-box">
+        <div class="def-icon">📖</div>
+        <div class="def-text">
+          <strong>Definition:</strong> Artificial Intelligence (AI) is the ability of a <em>computer or machine</em> to think, learn, and solve problems like a human being. It means making machines smart enough to perform tasks that normally require human intelligence.
+        </div>
+      </div>
+      <div class="two-col">
+        <div class="info-card">
+          <div class="card-icon">🧠</div>
+          <h3>Human Intelligence</h3>
+          <p>Humans learn from experience, understand language, recognize faces, and make decisions.</p>
+        </div>
+        <div class="info-card highlight-card">
+          <div class="card-icon">🤖</div>
+          <h3>AI Intelligence</h3>
+          <p>AI makes computers do the same things — learning from data, understanding language, and making smart decisions!</p>
+        </div>
+      </div>
+      <div class="fun-fact">
+        <span>💡 Fun Fact:</span> The term "Artificial Intelligence" was first used by <strong>John McCarthy</strong> in 1956!
+      </div>
+    </div>
+    <div class="slide-number">02</div>
+  </div>
+
+  <!-- ===== SLIDE 3: AI IN DAILY LIFE ===== -->
+  <div class="slide slide-purple" id="slide-3">
+    <div class="slide-content">
+      <div class="slide-header">
+        <div class="slide-tag">Real World</div>
+        <h2>AI in Your Daily Life</h2>
+      </div>
+      <p class="slide-intro">You already use AI every day — you just didn't know it! 🎉</p>
+      <div class="grid-3">
+        <div class="daily-card">
+          <div class="daily-icon">📱</div>
+          <h3>Siri & Google Assistant</h3>
+          <p>Voice assistants that understand what you say and answer your questions.</p>
+        </div>
+        <div class="daily-card">
+          <div class="daily-icon">🎵</div>
+          <h3>Spotify / YouTube</h3>
+          <p>AI recommends songs and videos you'll love based on what you listened to before.</p>
+        </div>
+        <div class="daily-card">
+          <div class="daily-icon">📸</div>
+          <h3>Face Unlock</h3>
+          <p>Your phone recognizes your face using AI to unlock itself safely.</p>
+        </div>
+        <div class="daily-card">
+          <div class="daily-icon">🛒</div>
+          <h3>Amazon / Flipkart</h3>
+          <p>AI suggests products you might want to buy based on your previous purchases.</p>
+        </div>
+        <div class="daily-card">
+          <div class="daily-icon">🎮</div>
+          <h3>Video Games</h3>
+          <p>Enemies in games think and react to you using AI — they never play the same way twice!</p>
+        </div>
+        <div class="daily-card">
+          <div class="daily-icon">🚗</div>
+          <h3>Google Maps</h3>
+          <p>AI calculates the fastest route and predicts traffic jams in real time.</p>
+        </div>
+      </div>
+    </div>
+    <div class="slide-number">03</div>
+  </div>
+
+  <!-- ===== SLIDE 4: HISTORY OF AI ===== -->
+  <div class="slide slide-dark" id="slide-4">
+    <div class="slide-content">
+      <div class="slide-header">
+        <div class="slide-tag">History</div>
+        <h2>Journey of Artificial Intelligence</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-year">1950</div>
+          <div class="timeline-content">
+            <strong>Alan Turing's Test</strong>
+            <p>Famous mathematician Alan Turing proposed the "Turing Test" — a way to check if a machine can think like a human.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">1956</div>
+          <div class="timeline-content">
+            <strong>AI is Born!</strong>
+            <p>John McCarthy coins the term "Artificial Intelligence" at a conference at Dartmouth College.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">1997</div>
+          <div class="timeline-content">
+            <strong>Deep Blue vs. Chess Champion</strong>
+            <p>IBM's Deep Blue AI defeated world chess champion Garry Kasparov — a huge milestone!</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">2011</div>
+          <div class="timeline-content">
+            <strong>Siri Arrives</strong>
+            <p>Apple launches Siri, bringing AI voice assistants to millions of people's pockets.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">2022</div>
+          <div class="timeline-content">
+            <strong>ChatGPT Revolution</strong>
+            <p>OpenAI releases ChatGPT — an AI that can hold full conversations, write essays, and solve problems!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="slide-number">04</div>
+  </div>
+
+  <!-- ===== SLIDE 5: BRANCHES OF AI (OVERVIEW) ===== -->
+  <div class="slide slide-gradient" id="slide-5">
+    <div class="slide-content">
+      <div class="slide-header">
+        <div class="slide-tag">Branches of AI</div>
+        <h2>The Big Family of AI</h2>
+      </div>
+      <p class="slide-intro">AI is not just one thing — it has many branches, each doing something amazing!</p>
+      <div class="branches-tree">
+        <div class="tree-root">🤖 Artificial Intelligence</div>
+        <div class="tree-branches">
+          <div class="branch-pill" onclick="goToSlide(6)">🧠 Machine Learning</div>
+          <div class="branch-pill" onclick="goToSlide(8)">🗣️ Natural Language Processing</div>
+          <div class="branch-pill" onclick="goToSlide(10)">👁️ Computer Vision</div>
+          <div class="branch-pill" onclick="goToSlide(12)">🦾 Robotics</div>
+          <div class="branch-pill" onclick="goToSlide(14)">🔬 Deep Learning</div>
+          <div class="branch-pill" onclick="goToSlide(16)">💡 Expert Systems</div>
+          <div class="branch-pill" onclick="goToSlide(17)">🎯 Fuzzy Logic</div>
+          <div class="branch-pill" onclick="goToSlide(18)">🕹️ Reinforcement Learning</div>
+        </div>
+      </div>
+      <p class="click-hint">👆 Click any branch to jump directly to that topic!</p>
+    </div>
+    <div class="slide-number">05</div>
+  </div>
+
+  <!-- ===== SLIDE 6: MACHINE LEARNING ===== -->
+  <div class="slide slide-blue" id="slide-6">
+    <div class="slide-content">
+      <div class="slide-header">
+        <div class="slide-tag branch-tag ml-tag">🧠 Branch 1</div>
+        <h2>Machine Learning (ML)</h2>
+      </div>
+      <div class="definition-box">
+        <div class="def-icon">📖</div>
+        <div class="def-text">
+          <strong>Definition:</strong> Machine Learning is a way to teach computers by giving them lots of data (examples) instead of step-by-step instructions. The computer <em>learns patterns</em> from the data and improves over time — just like how you learn from practice!
+        </div>
+      </div>
+      <div class="analogy-box">
+        <div class="analogy-icon">💡</div>
+        <div>
+          <strong>Simple Analogy:</strong> Imagine you're learning to identify cats vs. dogs. You look at 1000 pictures, and soon you can tell them apart. ML works the same way — it looks at millions of examples and learns the pattern!
+        </div>
+      </div>
+      <div class="two-col">
+        <div class="example-list">
+          <h3>📌 Real Examples of ML</h3>
+          <div class="example-item">📧 Gmail filtering spam emails</div>
+          <div class="example-item">🎬 Netflix recommending movies</div>
+          <div class="example-item">🏦 Bank detecting fraud</div>
+          <div class="example-item">🩺 Predicting diseases from symptoms</div>
+        </div>
+        <div class="ml-types">
+          <h3>📂 Types of ML</h3>
+          <div class="type-tag">👩‍🏫 Supervised Learning</div>
+          <div class="type-tag">🔍 Unsupervised Learning</div>
+          <div class="type-tag">🎮 Reinforcement Learning</div>
+        </div>
+      </div>
+    </div>
+    <div class="slide-number">06</div>
+  </div>
+
+  <!-- ===== SLIDE 7: ML TYPES DEEP DIVE ===== -->
+  <div class="slide slide-purple" id="slide-7">
+    <div class="slide-content">
+      <div class="slide-header">
+        <div class="slide-tag branch-tag ml-tag">🧠 Machine Learning</div>
+        <h2>Types of Machine Learning</h2>
+      </div>
+      <div class="three-cards">
+        <div class="type-card card-green">
+          <div class="type-icon">👩‍🏫</div>
+          <h3>Supervised Learning</h3>
+          <div class="type-def">The computer learns from <strong>labeled examples</strong>. Like a teacher giving answers!</div>
+          <div class="type-example">
+            <strong>Example:</strong> A doctor shows the AI 10,000 X-rays labeled "cancer" or "no cancer." Now the AI can detect cancer on its own!
+          </div>
+        </div>
+        <div class="type-card card-orange">
+          <div class="type-icon">🔍</div>
+          <h3>Unsupervised Learning</h3>
+          <div class="type-def">The computer finds <strong>patterns on its own</strong> — no labels given!</div>
+          <div class="type-example">
+            <strong>Example:</strong> Give AI customer data. It automatically groups customers with similar buying habits — without being told how!
+          </div>
+        </div>
+        <div class="type-card card-blue">
+          <div class="type-icon">🎮</div>
+          <h3>Reinforcement Learning</h3>
+          <div class="type-def">The computer learns by <strong>trial and error</strong>, getting rewards for good actions!</div>
+          <div class="type-example">
+            <strong>Example:</strong> An AI learns to play chess — it gets a "reward" each time it wins and learns to play better and better!
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="slide-number">07</div>
+  </div>
+
+  <!-- ===== SLIDE 8: NLP ===== -->
+  <div class="slide slide-dark" id="slide-8">
+    <div class="slide-content">
+      <div class="slide-header">
+        <div class="slide-tag branch-tag nlp-tag">🗣️ Branch 2</div>
+        <h2>Natural Language Processing (NLP)</h2>
+      </div>
+      <div class="definition-box">
+        <div class="def-icon">📖</div>
+        <div class="def-text">
+          <strong>Definition:</strong> Natural Language Processing (NLP) is a branch of AI that helps computers <em>understand, read, and speak human language</em> (like English, Hindi, etc.). It bridges the gap between human communication and computer understanding.
+        </div>
+      </div>
+      <div class="analogy-box">
+        <div class="analogy-icon">💡</div>
+        <div>
+          <strong>Simple Analogy:</strong> When you ask Alexa "What's the weather today?", NLP helps it understand your words, figure out what you want, and give you a reply — all in seconds!
+        </div>
+      </div>
+      <div class="nlp-tasks">
+        <h3>⚙️ What Can NLP Do?</h3>
+        <div class="task-grid">
+          <div class="task-item">🌐 <span>Translation</span><small>Google Translate converts Hindi to English!</small></div>
+          <div class="task-item">😊 <span>Sentiment Analysis</span><small>Detects if a review is positive or negative</small></div>
+          <div class="task-item">🤖 <span>Chatbots</span><small>Customer support bots that answer your questions</small></div>
+          <div class="task-item">🎤 <span>Speech Recognition</span><small>Converts your voice into text</small></div>
+          <div class="task-item">📝 <span>Autocomplete</span><small>Google suggests what you're typing!</small></div>
+          <div class="task-item">📄 <span>Summarization</span><small>Condenses a long article into a few lines</small></div>
+        </div>
+      </div>
+    </div>
+    <div class="slide-number">08</div>
+  </div>
+
+  <!-- ===== SLIDE 9: NLP EXAMPLES ===== -->
+  <div class="slide slide-blue" id="slide-9">
+    <div class="slide-content">
+      <div class="slide-header">
+        <div class="slide-tag branch-tag nlp-tag">🗣️ NLP in Action</div>
+        <h2>How ChatGPT & Siri Work</h2>
+      </div>
+      <div class="chat-demo">
+        <div class="chat-title">💬 You vs. AI — A Conversation</div>
+        <div class="chat-messages">
+          <div class="chat-msg user-msg">
+            <div class="msg-avatar">👦</div>
+            <div class="msg-bubble">What is 2 + 2?</div>
+          </div>
+          <div class="chat-msg ai-msg">
+            <div class="msg-avatar">🤖</div>
+            <div class="msg-bubble">The answer is 4! 😊</div>
+          </div>
+          <div class="chat-msg user-msg">
+            <div class="msg-avatar">👦</div>
+            <div class="msg-bubble">Write a poem about the moon.</div>
+          </div>
+          <div class="chat-msg ai-msg">
+            <div class="msg-avatar">🤖</div>
+            <div class="msg-bubble">The moon glows bright in the night sky,<br>A silver lantern hung up high...</div>
+          </div>
+        </div>
+        <div class="chat-caption">NLP allows AI to understand your question, think, and reply — in any language!</div>
+      </div>
+      <div class="nlp-apps">
+        <div class="app-pill">🔵 ChatGPT</div>
+        <div class="app-pill">🍎 Siri</div>
+        <div class="app-pill">🟢 WhatsApp Bots</div>
+        <div class="app-pill">🌐 Google Translate</div>
+        <div class="app-pill">📧 Gmail Smart Reply</div>
+      </div>
+    </div>
+    <div class="slide-number">09</div>
+  </div>
+
+  <!-- ===== SLIDE 10: COMPUTER VISION ===== -->
+  <div class="slide slide-gradient" id="slide-10">
+    <div class="slide-content">
+      <div class="slide-header">
+        <div class="slide-tag branch-tag cv-tag">👁️ Branch 3</div>
+        <h2>Computer Vision</h2>
+      </div>
+      <div class="definition-box">
+        <div class="def-icon">📖</div>
+        <div class="def-text">
+          <strong>Definition:</strong> Computer Vision is a branch of AI that allows computers to <em>see, interpret, and understand images and videos</em>, just like how our human eyes work with our brain.
+        </div>
+      </div>
+      <div class="vision-demo">
+        <div class="vision-image">
+          <div class="vision-emoji">🐱</div>
+          <div class="vision-label">Image Input</div>
+        </div>
+        <div class="vision-arrow">→</div>
+        <div class="vision-process">
+          <div class="process-step">Pixels detected</div>
+          <div class="process-step">Edges found</div>
+          <div class="process-step">Patterns matched</div>
+        </div>
+        <div class="vision-arrow">→</div>
+        <div class="vision-output">
+          <div class="output-label">🤖 AI Says:</div>
+          <div class="output-text">"This is a CAT! 🐱<br>Confidence: 98.7%"</div>
+        </div>
+      </div>
+      <div class="cv-apps">
+        <h3>🌟 Real-World Uses</h3>
+        <div class="app-cards">
+          <div class="app-item">📱 Face Unlock on phones</div>
+          <div class="app-item">🏥 Medical image diagnosis (detecting tumors)</div>
+          <div class="app-item">🚗 Self-driving cars seeing the road</div>
+          <div class="app-item">🔒 CCTV security systems</div>
+          <div class="app-item">🛃 Airport face recognition</div>
+          <div class="app-item">📸 Instagram filters & effects</div>
+        </div>
+      </div>
+    </div>
+    <div class="slide-number">10</div>
+  </div>
+
+  <!-- ===== SLIDE 11: COMPUTER VISION EXAMPLES ===== -->
+  <div class="slide slide-purple" id="slide-11">
+    <div class="slide-content">
+      <div class="slide-header">
+        <div class="slide-tag branch-tag cv-tag">👁️ Computer Vision</div>
+        <h2>Self-Driving Cars — AI Eyes on the Road!</h2>
+      </div>
+      <div class="car-demo">
+        <div class="road-scene">
+          <div class="road-emoji">🛣️🚗🚦🏠🌳</div>
+          <div class="detection-boxes">
+            <div class="det-box" style="top:20%;left:15%">🚦<small>Traffic Light: RED</small></div>
+            <div class="det-box" style="top:40%;left:50%">🚶<small>Pedestrian detected</small></div>
+            <div class="det-box" style="top:60%;left:25%">🚧<small>Road sign</small></div>
+          </div>
+        </div>
+        <div class="car-info">
+          <h3>How Self-Driving Cars Use Computer Vision:</h3>
+          <div class="step-list">
+            <div class="step">📷 <strong>Step 1:</strong> Cameras capture the road 30 times per second</div>
+            <div class="step">🧠 <strong>Step 2:</strong> AI identifies cars, people, signs, and traffic lights</div>
+            <div class="step">🗺️ <strong>Step 3:</strong> AI decides: speed up, slow down, or turn</div>
+            <div class="step">🚗 <strong>Step 4:</strong> The car moves safely — no human driver needed!</div>
+          </div>
+          <div class="example-company">🏢 Companies: Tesla, Waymo, Uber</div>
+        </div>
+      </div>
+    </div>
+    <div class="slide-number">11</div>
+  </div>
+
+  <!-- ===== SLIDE 12: ROBOTICS ===== -->
+  <div class="slide slide-dark" id="slide-12">
+    <div class="slide-content">
+      <div class="slide-header">
+        <div class="slide-tag branch-tag robot-tag">🦾 Branch 4</div>
+        <h2>Robotics</h2>
+      </div>
+      <div class="definition-box">
+        <div class="def-icon">📖</div>
+        <div class="def-text">
+          <strong>Definition:</strong> Robotics is a field of AI that involves creating <em>intelligent machines (robots)</em> that can perform tasks in the physical world. These robots use sensors, cameras, and AI to move, sense, and interact with their environment.
+        </div>
+      </div>
+      <div class="robot-showcase">
+        <div class="robot-card">
+          <div class="robot-emoji">🦿</div>
+          <h3>Industrial Robots</h3>
+          <p>Build cars in factories — welding, painting, and assembling parts 24/7 without breaks!</p>
+          <div class="robot-tag-label">Example: BMW Factory Robots</div>
+        </div>
+        <div class="robot-card">
+          <div class="robot-emoji">🤝</div>
+          <h3>Social Robots</h3>
+          <p>Interact with humans — can talk, show emotions, and help elderly people or children.</p>
+          <div class="robot-tag-label">Example: Pepper by SoftBank</div>
+        </div>
+        <div class="robot-card">
+          <div class="robot-emoji">🚀</div>
+          <h3>Space Robots</h3>
+          <p>Explore planets! NASA's Mars rover "Perseverance" uses AI to navigate the Martian surface.</p>
+          <div class="robot-tag-label">Example: NASA Perseverance</div>
+        </div>
+        <div class="robot-card">
+          <div class="robot-emoji">🏥</div>
+          <h3>Medical Robots</h3>
+          <p>Assist surgeons in delicate operations with extreme precision and steady hands.</p>
+          <div class="robot-tag-label">Example: Da Vinci Surgical Robot</div>
+        </div>
+      </div>
+    </div>
+    <div class="slide-number">12</div>
+  </div>
+
+  <!-- ===== SLIDE 13: ROBOTICS FUN ===== -->
+  <div class="slide slide-blue" id="slide-13">
+    <div class="slide-content">
+      <div class="slide-header">
+        <div class="slide-tag branch-tag robot-tag">🦾 Robotics</div>
+        <h2>Amazing Robots You Should Know!</h2>
+      </div>
+      <div class="robot-profiles">
+        <div class="profile-card">
+          <div class="profile-big-emoji">🤸</div>
+          <h3>Atlas by Boston Dynamics</h3>
+          <div class="profile-desc">Can run, jump, do backflips, and carry heavy objects. Uses AI to balance perfectly!</div>
+          <div class="profile-fact">🌟 Can jump over 40cm high obstacles</div>
+        </div>
+        <div class="profile-card">
+          <div class="profile-big-emoji">🐕</div>
+          <h3>Spot — Robot Dog</h3>
+          <div class="profile-desc">A four-legged robot that walks like a dog! Used for inspecting dangerous locations like construction sites and disaster areas.</div>
+          <div class="profile-fact">🌟 Climbs stairs and rough terrain</div>
+        </div>
+        <div class="profile-card">
+          <div class="profile-big-emoji">🏭</div>
+          <h3>Amazon Warehouse Robots</h3>
+          <div class="profile-desc">Move thousands of product shelves automatically so workers don't have to walk miles in a warehouse!</div>
+          <div class="profile-fact">🌟 Amazon uses 750,000+ robots!</div>
+        </div>
+      </div>
+    </div>
+    <div class="slide-number">13</div>
+  </div>
+
+  <!-- ===== SLIDE 14: DEEP LEARNING ===== -->
+  <div class="slide slide-gradient" id="slide-14">
+    <div class="slide-content">
+      <div class="slide-header">
+        <div class="slide-tag branch-tag dl-tag">🔬 Branch 5</div>
+        <h2>Deep Learning</h2>
+      </div>
+      <div class="definition-box">
+        <div class="def-icon">📖</div>
+        <div class="def-text">
+          <strong>Definition:</strong> Deep Learning is a special kind of Machine Learning that uses <em>Neural Networks</em> — systems modeled after the human brain — to learn from enormous amounts of data. It can find very complex patterns that normal ML can't!
+        </div>
+      </div>
+      <div class="brain-network">
+        <div class="network-label">Input Layer</div>
+        <div class="network-nodes">
+          <div class="node">📷</div>
+          <div class="node">📷</div>
+          <div class="node">📷</div>
+        </div>
+        <div class="network-arrow">→</div>
+        <div class="hidden-layers">
+          <div class="h-layer">
+            <div class="h-node"></div>
+            <div class="h-node"></div>
+            <div class="h-node"></div>
+            <div class="h-node"></div>
+          </div>
+          <div class="h-layer">
+            <div class="h-node"></div>
+            <div class="h-node"></div>
+            <div class="h-node"></div>
+            <div class="h-node"></div>
+          </div>
+          <div class="h-layer">
+            <div class="h-node"></div>
+            <div class="h-node"></div>
+            <div class="h-node"></div>
+          </div>
+        </div>
+        <div class="network-arrow">→</div>
+        <div class="network-nodes">
+          <div class="node out-node">🐱 Cat</div>
+        </div>
+        <div class="network-label">Output</div>
+      </div>
+      <div class="dl-examples">
+        <div class="dl-ex">🎨 Create art (DALL·E generates images from text!)</div>
+        <div class="dl-ex">🎤 Voice recognition (Google Speech-to-Text)</div>
+        <div class="dl-ex">🧬 Discover medicines (AlphaFold by Google)</div>
+        <div class="dl-ex">🎬 Deepfakes & special effects in movies</div>
+      </div>
+    </div>
+    <div class="slide-number">14</div>
+  </div>
+
+  <!-- ===== SLIDE 15: DEEP LEARNING EXAMPLES ===== -->
+  <div class="slide slide-purple" id="slide-15">
+    <div class="slide-content">
+      <div class="slide-header">
+        <div class="slide-tag branch-tag dl-tag">🔬 Deep Learning</div>
+        <h2>The Neural Network — Brain-Inspired AI</h2>
+      </div>
+      <div class="two-col">
+        <div class="brain-side">
+          <h3>🧠 Human Brain</h3>
+          <div class="brain-fact">
+            <div class="bf-item">Has ~86 billion neurons</div>
+            <div class="bf-item">Neurons connect & communicate</div>
+            <div class="bf-item">Learns by forming new connections</div>
+            <div class="bf-item">Gets smarter with experience</div>
+          </div>
+        </div>
+        <div class="nn-side">
+          <h3>🤖 Neural Network</h3>
+          <div class="brain-fact">
+            <div class="bf-item">Has millions of artificial neurons</div>
+            <div class="bf-item">Nodes connect & share numbers</div>
+            <div class="bf-item">Learns by adjusting connection weights</div>
+            <div class="bf-item">Gets smarter with more data</div>
+          </div>
+        </div>
+      </div>
+      <div class="dl-achievement">
+        <h3>🏆 Deep Learning Achievements</h3>
+        <div class="achieve-grid">
+          <div class="achieve-item">🎭 Generates realistic human faces that don't exist</div>
+          <div class="achieve-item">🏥 Detects cancer more accurately than some doctors</div>
+          <div class="achieve-item">🎵 Composes music in any style you want</div>
+          <div class="achieve-item">🌍 Translates 100+ languages in real time</div>
+        </div>
+      </div>
+    </div>
+    <div class="slide-number">15</div>
+  </div>
+
+  <!-- ===== SLIDE 16: EXPERT SYSTEMS ===== -->
+  <div class="slide slide-dark" id="slide-16">
+    <div class="slide-content">
+      <div class="slide-header">
+        <div class="slide-tag branch-tag es-tag">💡 Branch 6</div>
+        <h2>Expert Systems</h2>
+      </div>
+      <div class="definition-box">
+        <div class="def-icon">📖</div>
+        <div class="def-text">
+          <strong>Definition:</strong> An Expert System is an AI program that <em>mimics the knowledge and decision-making ability of a human expert</em> in a specific field. It uses a large "knowledge base" and a set of rules to give advice — just like asking a specialist!
+        </div>
+      </div>
+      <div class="expert-demo">
+        <div class="expert-left">
+          <h3>🩺 Medical Expert System Example</h3>
+          <div class="qa-chain">
+            <div class="qa-item">
+              <div class="q-text">❓ Do you have a fever?</div>
+              <div class="a-text answer-yes">→ Yes</div>
+            </div>
+            <div class="qa-item">
+              <div class="q-text">❓ Is there a sore throat?</div>
+              <div class="a-text answer-yes">→ Yes</div>
+            </div>
+            <div class="qa-item">
+              <div class="q-text">❓ Running nose?</div>
+              <div class="a-text answer-yes">→ Yes</div>
+            </div>
+          </div>
+          <div class="expert-result">🤖 Expert System: "Likely diagnosis: <strong>Common Cold</strong>. Recommend rest and hydration."</div>
+        </div>
+        <div class="expert-right">
+          <h3>📌 Where Expert Systems Are Used</h3>
+          <div class="expert-uses">
+            <div class="eu-item">🩺 Medical diagnosis systems (like MYCIN)</div>
+            <div class="eu-item">💰 Bank loan approval systems</div>
+            <div class="eu-item">⚙️ Industrial troubleshooting</div>
+            <div class="eu-item">🏛️ Legal advisory systems</div>
+            <div class="eu-item">🌾 Agricultural advice (crop diseases)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="slide-number">16</div>
+  </div>
+
+  <!-- ===== SLIDE 17: FUZZY LOGIC ===== -->
+  <div class="slide slide-blue" id="slide-17">
+    <div class="slide-content">
+      <div class="slide-header">
+        <div class="slide-tag branch-tag fl-tag">🎯 Branch 7</div>
+        <h2>Fuzzy Logic</h2>
+      </div>
+      <div class="definition-box">
+        <div class="def-icon">📖</div>
+        <div class="def-text">
+          <strong>Definition:</strong> Fuzzy Logic is a type of AI that handles <em>uncertainty and partial truths</em>. Regular computers think in 0 or 1 (yes or no). Fuzzy Logic allows values between 0 and 1 — like "somewhat true" or "mostly false." It works like how humans actually think!
+        </div>
+      </div>
+      <div class="fuzzy-demo">
+        <div class="fuzzy-comparison">
+          <div class="fuzzy-col">
+            <h3>💻 Normal Computer Thinking</h3>
+            <div class="fuzzy-examples">
+              <div class="fe-item fe-binary">Is it HOT? → YES (1) or NO (0)</div>
+              <div class="fe-item fe-binary">Is tall? → YES or NO</div>
+              <div class="fe-item fe-binary">Is fast? → YES or NO</div>
+            </div>
+            <div class="fuzzy-problem">⚠️ Problem: What about "kind of hot" or "somewhat tall"?</div>
+          </div>
+          <div class="fuzzy-col">
+            <h3>🌊 Fuzzy Logic Thinking</h3>
+            <div class="fuzzy-examples">
+              <div class="fe-item fe-fuzzy">Is it HOT? → 0.75 (mostly hot)</div>
+              <div class="fe-item fe-fuzzy">Is tall? → 0.4 (average height)</div>
+              <div class="fe-item fe-fuzzy">Is fast? → 0.9 (very fast)</div>
+            </div>
+            <div class="fuzzy-solution">✅ Solution: Captures the in-between values — just like real life!</div>
+          </div>
+        </div>
+      </div>
+      <div class="fuzzy-apps">
+        <h3>⚙️ Where Fuzzy Logic is Used</h3>
+        <div class="fa-grid">
+          <div class="fa-item">🌀 Washing machine — detects how dirty clothes are</div>
+          <div class="fa-item">❄️ AC — adjusts temperature intelligently</div>
+          <div class="fa-item">📷 Camera autofocus system</div>
+          <div class="fa-item">🚂 Bullet train speed control</div>
+        </div>
+      </div>
+    </div>
+    <div class="slide-number">17</div>
+  </div>
+
+  <!-- ===== SLIDE 18: REINFORCEMENT LEARNING ===== -->
+  <div class="slide slide-gradient" id="slide-18">
+    <div class="slide-content">
+      <div class="slide-header">
+        <div class="slide-tag branch-tag rl-tag">🕹️ Branch 8</div>
+        <h2>Reinforcement Learning</h2>
+      </div>
+      <div class="definition-box">
+        <div class="def-icon">📖</div>
+        <div class="def-text">
+          <strong>Definition:</strong> Reinforcement Learning is a type of Machine Learning where an AI <em>learns by interacting with an environment</em>. It gets a reward for good actions and a penalty for bad actions — very much like training a pet!
+        </div>
+      </div>
+      <div class="rl-cycle">
+        <div class="rl-agent">🤖 AI Agent</div>
+        <div class="rl-arrow">takes action →</div>
+        <div class="rl-env">🌍 Environment</div>
+        <div class="rl-arrow">← gives reward</div>
+        <div class="rl-state">📊 New State</div>
+        <div class="rl-loop">🔄 Loop repeats until AI masters the task!</div>
+      </div>
+      <div class="two-col">
+        <div class="rl-analogy">
+          <h3>🐕 Like Training a Dog</h3>
+          <div class="step">✅ Does the right trick → gets a treat (reward)</div>
+          <div class="step">❌ Does wrong thing → no treat (penalty)</div>
+          <div class="step">🔄 Repeats many times → learns perfectly!</div>
+        </div>
+        <div class="rl-uses">
+          <h3>🌟 Real Applications</h3>
+          <div class="step">♟️ AlphaGo — defeated world Go champion</div>
+          <div class="step">🎮 OpenAI trained AI to play video games</div>
+          <div class="step">🚗 Teaching self-driving cars to navigate</div>
+          <div class="step">💊 Drug discovery optimization</div>
+        </div>
+      </div>
+    </div>
+    <div class="slide-number">18</div>
+  </div>
+
+  <!-- ===== SLIDE 19: AI ETHICS ===== -->
+  <div class="slide slide-dark" id="slide-19">
+    <div class="slide-content">
+      <div class="slide-header">
+        <div class="slide-tag">⚖️ Ethics</div>
+        <h2>Responsible AI — The Good & The Concerns</h2>
+      </div>
+      <div class="ethics-split">
+        <div class="ethics-good">
+          <h3>✅ Benefits of AI</h3>
+          <div class="ethics-list">
+            <div class="e-item good-item">🏥 Saves lives through early disease detection</div>
+            <div class="e-item good-item">📚 Personalized education for each student</div>
+            <div class="e-item good-item">♿ Helps disabled people with voice assistants</div>
+            <div class="e-item good-item">🌍 Fights climate change by optimizing energy</div>
+            <div class="e-item good-item">🚜 Smart farming for better food production</div>
+          </div>
+        </div>
+        <div class="ethics-bad">
+          <h3>⚠️ Concerns About AI</h3>
+          <div class="ethics-list">
+            <div class="e-item bad-item">🔒 Privacy — AI can track everything we do</div>
+            <div class="e-item bad-item">👔 Job loss — machines replacing human workers</div>
+            <div class="e-item bad-item">🎭 Deepfakes — fake videos that look real</div>
+            <div class="e-item bad-item">⚖️ Bias — AI can be unfair if not trained correctly</div>
+            <div class="e-item bad-item">🤖 Dependence — relying too much on AI</div>
+          </div>
+        </div>
+      </div>
+      <div class="ethics-conclusion">
+        <div class="ec-icon">🌟</div>
+        <div class="ec-text">AI is a powerful tool — like fire, it can warm your home OR burn it down. The key is to use it <strong>wisely, fairly, and responsibly!</strong></div>
+      </div>
+    </div>
+    <div class="slide-number">19</div>
+  </div>
+
+  <!-- ===== SLIDE 20: SUMMARY & QUIZ ===== -->
+  <div class="slide slide-title" id="slide-20">
+    <div class="slide-content">
+      <div class="slide-header center-header">
+        <div class="slide-tag">🎓 Summary</div>
+        <h2>What You Learned Today!</h2>
+      </div>
+      <div class="summary-grid">
+        <div class="sum-card" onclick="goToSlide(2)">
+          <div class="sum-num">01</div>
+          <div class="sum-icon">🤖</div>
+          <div class="sum-text">What is AI</div>
+        </div>
+        <div class="sum-card" onclick="goToSlide(6)">
+          <div class="sum-num">02</div>
+          <div class="sum-icon">🧠</div>
+          <div class="sum-text">Machine Learning</div>
+        </div>
+        <div class="sum-card" onclick="goToSlide(8)">
+          <div class="sum-num">03</div>
+          <div class="sum-icon">🗣️</div>
+          <div class="sum-text">NLP</div>
+        </div>
+        <div class="sum-card" onclick="goToSlide(10)">
+          <div class="sum-num">04</div>
+          <div class="sum-icon">👁️</div>
+          <div class="sum-text">Computer Vision</div>
+        </div>
+        <div class="sum-card" onclick="goToSlide(12)">
+          <div class="sum-num">05</div>
+          <div class="sum-icon">🦾</div>
+          <div class="sum-text">Robotics</div>
+        </div>
+        <div class="sum-card" onclick="goToSlide(14)">
+          <div class="sum-num">06</div>
+          <div class="sum-icon">🔬</div>
+          <div class="sum-text">Deep Learning</div>
+        </div>
+        <div class="sum-card" onclick="goToSlide(16)">
+          <div class="sum-num">07</div>
+          <div class="sum-icon">💡</div>
+          <div class="sum-text">Expert Systems</div>
+        </div>
+        <div class="sum-card" onclick="goToSlide(17)">
+          <div class="sum-num">08</div>
+          <div class="sum-icon">🎯</div>
+          <div class="sum-text">Fuzzy Logic</div>
+        </div>
+        <div class="sum-card" onclick="goToSlide(18)">
+          <div class="sum-num">09</div>
+          <div class="sum-icon">🕹️</div>
+          <div class="sum-text">Reinforcement Learning</div>
+        </div>
+      </div>
+      <div class="quiz-section">
+        <h3>🧪 Quick Quiz Time!</h3>
+        <div id="quiz-container">
+          <div class="quiz-q" id="q1" style="display:block">
+            <p><strong>Q1:</strong> Which branch of AI helps computers understand human language?</p>
+            <button class="quiz-btn" onclick="checkAnswer('q1','b')">A) Computer Vision</button>
+            <button class="quiz-btn" onclick="checkAnswer('q1','b')">B) NLP</button>
+            <button class="quiz-btn" onclick="checkAnswer('q1','b')">C) Robotics</button>
+          </div>
+        </div>
+        <div id="quiz-feedback" class="quiz-feedback"></div>
+      </div>
+      <button class="start-btn" onclick="goToSlide(1)" style="margin-top:1rem">↩ Back to Start</button>
+      <a href="worksheet.html" class="ws-link-btn ws-link-big">📝 Open Practice Worksheet →</a>
+      <a href="teachable-machine.html" class="ws-link-btn ws-link-big" style="background:linear-gradient(135deg,#34a853,#4285f4);box-shadow:0 6px 25px rgba(52,168,83,0.3);">🤖 Teachable Machine Guide →</a>
+      <a href="alexa-ai.html" class="ws-link-btn ws-link-big" style="background:linear-gradient(135deg,#00adef,#0070a3);box-shadow:0 6px 25px rgba(0,173,239,0.3);">📢 How Alexa Works →</a>
+    </div>
+    <div class="slide-number">20</div>
+  </div>
+
+</div><!-- end slides-wrapper -->
+
+<!-- Dot navigation -->
+<div class="dot-nav" id="dotNav"></div>
+
+<!-- Keyboard hint -->
+<div class="keyboard-hint">Use ← → arrow keys or click the buttons to navigate</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,910 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How Alexa Works — AI Inside | Class 8 Computer Science</title>
+  <meta name="description" content="Explore every AI technology inside Amazon Alexa — Speech Recognition, NLP, Deep Learning, TTS and more. Class 8 Computer Science." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="alexa-ai.css" />
+</head>
+<body>
+
+<div class="starfield" id="starfield"></div>
+<div class="particles" id="particles"></div>
+
+<!-- NAV -->
+<nav class="anav">
+  <a href="index.html" class="anav-back">← AI Slides</a>
+  <div class="anav-brand">
+    <div class="alexa-ring-mini"></div>
+    <span>How Alexa Works</span>
+  </div>
+  <div class="anav-right">
+    <span class="credit-pill">👨‍🏫 Biju Barman · Notre Dame Academy</span>
+  </div>
+</nav>
+
+<!-- Progress bar -->
+<div class="read-progress" id="readProgress"></div>
+
+<!-- ============================================================
+     HERO
+     ============================================================ -->
+<section class="hero-section" id="hero">
+  <div class="hero-wrap">
+    <div class="hero-left">
+      <div class="htag">🎯 Case Study · Amazon Alexa</div>
+      <h1 class="hero-h1">Every AI Inside<br><span class="alexa-glow">Amazon Alexa</span></h1>
+      <p class="hero-p">When you say <em>"Alexa, what's the weather today?"</em> — <strong>8 powerful AI technologies</strong> spring into action within milliseconds. Let's explore every one of them!</p>
+      <div class="hero-stats">
+        <div class="hs-item"><div class="hs-num">8</div><div class="hs-lab">AI Technologies</div></div>
+        <div class="hs-item"><div class="hs-num">300ms</div><div class="hs-lab">Response Time</div></div>
+        <div class="hs-item"><div class="hs-num">7+</div><div class="hs-lab">Languages</div></div>
+        <div class="hs-item"><div class="hs-num">100K+</div><div class="hs-lab">Skills Available</div></div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="alexa-device">
+        <div class="alexa-cylinder">
+          <div class="alexa-top-ring">
+            <div class="alexa-ring pulse-ring" id="alexaRing"></div>
+          </div>
+          <div class="alexa-body">
+            <div class="alexa-dots">
+              <div class="a-dot"></div>
+              <div class="a-dot"></div>
+              <div class="a-dot"></div>
+            </div>
+          </div>
+        </div>
+        <div class="alexa-label">Amazon Echo (Alexa)</div>
+        <div class="sound-waves" id="soundWaves">
+          <div class="sw sw1"></div>
+          <div class="sw sw2"></div>
+          <div class="sw sw3"></div>
+          <div class="sw sw4"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-quote">
+    <span class="hq-you">You:</span>
+    <span class="hq-text" id="heroQuote">"Alexa, what's the weather today?"</span>
+    <span class="cursor-blink">|</span>
+  </div>
+</section>
+
+<!-- ============================================================
+     COMPLETE PIPELINE — HOW ALEXA PROCESSES YOUR VOICE
+     ============================================================ -->
+<section class="pipeline-section" id="pipeline">
+  <div class="sec-inner">
+    <div class="sec-tag">⚙️ The Complete Journey</div>
+    <h2>What Happens in 300 Milliseconds?</h2>
+    <p class="sec-sub">From the moment you say "Alexa" to the moment she replies — here is the entire AI pipeline inside!</p>
+
+    <div class="pipeline-flow" id="pipelineFlow">
+      <div class="pf-step" data-ai="Wake Word" data-color="#00adef" onclick="showAICard(0)">
+        <div class="pf-icon">👂</div>
+        <div class="pf-label">Wake Word Detection</div>
+        <div class="pf-time">0–10ms</div>
+      </div>
+      <div class="pf-arrow">→</div>
+      <div class="pf-step" data-ai="ASR" data-color="#ff9900" onclick="showAICard(1)">
+        <div class="pf-icon">🎙️</div>
+        <div class="pf-label">Speech Recognition</div>
+        <div class="pf-time">10–80ms</div>
+      </div>
+      <div class="pf-arrow">→</div>
+      <div class="pf-step" data-ai="NLU" data-color="#a855f7" onclick="showAICard(2)">
+        <div class="pf-icon">🧠</div>
+        <div class="pf-label">Language Understanding</div>
+        <div class="pf-time">80–130ms</div>
+      </div>
+      <div class="pf-arrow">→</div>
+      <div class="pf-step" data-ai="Knowledge" data-color="#10b981" onclick="showAICard(3)">
+        <div class="pf-icon">📚</div>
+        <div class="pf-label">Knowledge Graph</div>
+        <div class="pf-time">130–200ms</div>
+      </div>
+      <div class="pf-arrow">→</div>
+      <div class="pf-step" data-ai="NLG" data-color="#ec4899" onclick="showAICard(4)">
+        <div class="pf-icon">✍️</div>
+        <div class="pf-label">Response Generation</div>
+        <div class="pf-time">200–250ms</div>
+      </div>
+      <div class="pf-arrow">→</div>
+      <div class="pf-step" data-ai="TTS" data-color="#f97316" onclick="showAICard(5)">
+        <div class="pf-icon">🔊</div>
+        <div class="pf-label">Text to Speech</div>
+        <div class="pf-time">250–300ms</div>
+      </div>
+    </div>
+    <p class="pipe-hint">👆 Click any step to explore the AI technology behind it!</p>
+
+    <!-- Pipeline card popup -->
+    <div class="pipe-card" id="pipeCard" style="display:none">
+      <div class="pc-close" onclick="document.getElementById('pipeCard').style.display='none'">✕</div>
+      <div class="pc-content" id="pcContent"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     AI TECHNOLOGY 1 — WAKE WORD DETECTION
+     ============================================================ -->
+<section class="ai-section" id="ai1">
+  <div class="sec-inner">
+    <div class="ai-num-badge">AI #1</div>
+    <div class="sec-tag" style="background:linear-gradient(135deg,#00adef,#0070a3)">👂 Wake Word Detection</div>
+    <h2>Always Listening — How Alexa Wakes Up</h2>
+
+    <div class="ai-def">
+      <div class="def-icon-big">👂</div>
+      <div>
+        <strong>Definition:</strong> Wake Word Detection is a lightweight AI model that runs <em>24 hours a day, 7 days a week</em> inside Alexa's chip, listening specifically for the word <strong>"Alexa"</strong> (or "Echo", "Computer"). It uses minimal power and only activates the full AI system when it hears the trigger word.
+      </div>
+    </div>
+
+    <div class="two-col-ai">
+      <div class="ai-explainer">
+        <h3>🔬 How Does It Work?</h3>
+        <div class="step-flow">
+          <div class="sf-step">
+            <div class="sf-num">1</div>
+            <div class="sf-text">Microphone captures all sounds — TV, talking, music — constantly</div>
+          </div>
+          <div class="sf-step">
+            <div class="sf-num">2</div>
+            <div class="sf-text">A tiny Neural Network analyses every 40ms audio chunk for patterns matching "Alexa"</div>
+          </div>
+          <div class="sf-step">
+            <div class="sf-num">3</div>
+            <div class="sf-text">Confidence score checked — must be > 90% to avoid false triggers</div>
+          </div>
+          <div class="sf-step">
+            <div class="sf-num">4</div>
+            <div class="sf-text">Confirmed → Blue ring lights up → Full Alexa system activates!</div>
+          </div>
+        </div>
+        <div class="ai-example">
+          <div class="ae-title">📌 Class 8 Example</div>
+          <div class="ae-text">Imagine you're in class and the teacher says "Listen everyone!" — you only pay attention when you hear those words, not every single sound. Alexa does the same thing with "Alexa" — it only "wakes up" when it hears its name!</div>
+        </div>
+      </div>
+      <div class="wakeword-demo">
+        <h3>🎙️ Live Demo — Listen!</h3>
+        <div class="audio-visualizer" id="audioViz">
+          <div class="av-bar" style="height:20%"></div>
+          <div class="av-bar" style="height:40%"></div>
+          <div class="av-bar" style="height:30%"></div>
+          <div class="av-bar" style="height:60%"></div>
+          <div class="av-bar" style="height:25%"></div>
+          <div class="av-bar" style="height:80%"></div>
+          <div class="av-bar" style="height:45%"></div>
+          <div class="av-bar" style="height:35%"></div>
+          <div class="av-bar" style="height:65%"></div>
+          <div class="av-bar" style="height:20%"></div>
+          <div class="av-bar" style="height:50%"></div>
+          <div class="av-bar" style="height:40%"></div>
+        </div>
+        <div class="ww-status" id="wwStatus">🔕 Waiting for wake word...</div>
+        <div class="ww-transcript" id="wwTranscript"></div>
+        <div class="confidence-meter">
+          <div class="cm-label">Confidence: <span id="confVal">0%</span></div>
+          <div class="cm-bar"><div class="cm-fill" id="confFill" style="width:0%"></div></div>
+        </div>
+        <button class="demo-btn" onclick="simulateWakeWord()">▶ Simulate "Alexa!"</button>
+        <div class="ww-fact">💡 Runs on a tiny chip using only <strong>1–2 milliwatts</strong> of power!</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     AI TECHNOLOGY 2 — ASR (SPEECH RECOGNITION)
+     ============================================================ -->
+<section class="ai-section alt-ai" id="ai2">
+  <div class="sec-inner">
+    <div class="ai-num-badge">AI #2</div>
+    <div class="sec-tag" style="background:linear-gradient(135deg,#ff9900,#cc7700)">🎙️ Automatic Speech Recognition (ASR)</div>
+    <h2>Turning Your Voice into Text</h2>
+
+    <div class="ai-def">
+      <div class="def-icon-big">🎙️</div>
+      <div>
+        <strong>Definition:</strong> Automatic Speech Recognition (ASR) is the AI that <em>converts spoken words into written text</em>. It analyses the sound waves of your voice, breaks them into tiny sound units called <strong>phonemes</strong>, and reconstructs the full sentence in text form using deep learning models.
+      </div>
+    </div>
+
+    <div class="asr-demo-full">
+      <h3>🔬 Sound to Text — Step by Step</h3>
+      <div class="asr-pipeline">
+        <div class="asr-stage">
+          <div class="asr-stage-icon">🎤</div>
+          <div class="asr-stage-title">Your Voice</div>
+          <div class="asr-stage-content">
+            <div class="soundwave-visual" id="swVis">
+              <canvas id="waveCanvas" width="180" height="60"></canvas>
+            </div>
+            <div class="asr-stage-label">"what's the weather"</div>
+          </div>
+        </div>
+        <div class="asr-arrow">→</div>
+        <div class="asr-stage">
+          <div class="asr-stage-icon">📊</div>
+          <div class="asr-stage-title">Spectrogram</div>
+          <div class="asr-stage-content">
+            <div class="spectrogram" id="spectro">
+              <div class="spec-row" style="background:linear-gradient(90deg,rgba(255,153,0,0.1),rgba(255,153,0,0.6),rgba(255,153,0,0.3),rgba(255,153,0,0.8),rgba(255,153,0,0.2))"></div>
+              <div class="spec-row" style="background:linear-gradient(90deg,rgba(255,153,0,0.3),rgba(255,153,0,0.9),rgba(255,153,0,0.5),rgba(255,153,0,0.4),rgba(255,153,0,0.7))"></div>
+              <div class="spec-row" style="background:linear-gradient(90deg,rgba(255,153,0,0.6),rgba(255,153,0,0.3),rgba(255,153,0,0.8),rgba(255,153,0,0.2),rgba(255,153,0,0.5))"></div>
+              <div class="spec-row" style="background:linear-gradient(90deg,rgba(255,153,0,0.2),rgba(255,153,0,0.7),rgba(255,153,0,0.4),rgba(255,153,0,0.9),rgba(255,153,0,0.3))"></div>
+              <div class="spec-row" style="background:linear-gradient(90deg,rgba(255,153,0,0.8),rgba(255,153,0,0.2),rgba(255,153,0,0.6),rgba(255,153,0,0.3),rgba(255,153,0,0.4))"></div>
+            </div>
+            <div class="asr-stage-label">Frequency patterns</div>
+          </div>
+        </div>
+        <div class="asr-arrow">→</div>
+        <div class="asr-stage">
+          <div class="asr-stage-icon">🔤</div>
+          <div class="asr-stage-title">Phonemes</div>
+          <div class="asr-stage-content">
+            <div class="phonemes-vis">
+              <span class="ph">w</span><span class="ph">ʌ</span><span class="ph">t</span>
+              <span class="ph">s</span><span class="ph">ð</span><span class="ph">ə</span>
+              <span class="ph">w</span><span class="ph">ɛ</span><span class="ph">ð</span><span class="ph">ər</span>
+            </div>
+            <div class="asr-stage-label">Sound units</div>
+          </div>
+        </div>
+        <div class="asr-arrow">→</div>
+        <div class="asr-stage">
+          <div class="asr-stage-icon">📝</div>
+          <div class="asr-stage-title">Text Output</div>
+          <div class="asr-stage-content">
+            <div class="text-output" id="textOutput">
+              <span class="to-word" style="animation-delay:0.1s">what's</span>
+              <span class="to-word" style="animation-delay:0.3s">the</span>
+              <span class="to-word" style="animation-delay:0.5s">weather</span>
+              <span class="to-word" style="animation-delay:0.7s">today?</span>
+            </div>
+            <div class="asr-stage-label">Recognised text</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="asr-challenges">
+        <h3>🧩 What Makes ASR Hard? (And How AI Solves It)</h3>
+        <div class="challenge-grid">
+          <div class="ch-card">
+            <div class="ch-icon">🗣️</div>
+            <h4>Different Accents</h4>
+            <p>"Water" sounds different in British, American, and Indian English. AI is trained on millions of accent variations!</p>
+          </div>
+          <div class="ch-card">
+            <div class="ch-icon">🔊</div>
+            <h4>Background Noise</h4>
+            <p>TV playing, kids talking, fan running. AI uses noise cancellation algorithms to focus on your voice!</p>
+          </div>
+          <div class="ch-card">
+            <div class="ch-icon">😷</div>
+            <h4>Muffled Speech</h4>
+            <p>Speaking from another room or with food in your mouth. Deep learning models fill in the gaps!</p>
+          </div>
+          <div class="ch-card">
+            <div class="ch-icon">🏃</div>
+            <h4>Fast Speech</h4>
+            <p>Some people talk very fast. AI uses Recurrent Neural Networks that process sequences in real time!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="ai-example">
+      <div class="ae-title">📌 Class 8 Example</div>
+      <div class="ae-text">When you dictate a WhatsApp message to your phone, it uses ASR to convert your voice to text. Alexa uses the same technology — but trained 1000x more because she needs to understand everyone perfectly, every time!</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     AI TECHNOLOGY 3 — NLU
+     ============================================================ -->
+<section class="ai-section" id="ai3">
+  <div class="sec-inner">
+    <div class="ai-num-badge">AI #3</div>
+    <div class="sec-tag" style="background:linear-gradient(135deg,#a855f7,#7c3aed)">🧠 Natural Language Understanding (NLU)</div>
+    <h2>Understanding What You Actually Mean</h2>
+
+    <div class="ai-def">
+      <div class="def-icon-big">🧠</div>
+      <div>
+        <strong>Definition:</strong> Natural Language Understanding (NLU) goes <em>beyond just reading words</em> — it finds the <strong>intent</strong> (what you want to do) and <strong>entities</strong> (key pieces of information) in your sentence. This is what makes Alexa truly "understand" you.
+      </div>
+    </div>
+
+    <div class="nlu-demo">
+      <h3>🔬 Breaking Down Your Sentence</h3>
+      <div class="sentence-breakdown" id="sentBreakdown">
+        <div class="sentence-full">"Alexa, play Bollywood songs at volume 7"</div>
+        <div class="breakdown-arrows">
+          <div class="ba-line"></div>
+        </div>
+        <div class="breakdown-parts">
+          <div class="bp-item bp-intent">
+            <div class="bp-label">Intent (What to do)</div>
+            <div class="bp-value">🎵 PlayMusic</div>
+          </div>
+          <div class="bp-item bp-entity">
+            <div class="bp-label">Entity: Genre</div>
+            <div class="bp-value">🎼 Bollywood</div>
+          </div>
+          <div class="bp-item bp-entity">
+            <div class="bp-label">Entity: Volume</div>
+            <div class="bp-value">🔊 7 (of 10)</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="nlu-examples">
+        <h3>💬 Same Intent, Different Sentences</h3>
+        <p class="nlu-ex-sub">NLU understands all of these as the same thing:</p>
+        <div class="intent-examples">
+          <div class="ie-item" onclick="highlightIntent(this)">
+            <div class="ie-sentence">"Play some music"</div>
+            <div class="ie-intent">Intent: PlayMusic</div>
+          </div>
+          <div class="ie-item" onclick="highlightIntent(this)">
+            <div class="ie-sentence">"I want to hear songs"</div>
+            <div class="ie-intent">Intent: PlayMusic</div>
+          </div>
+          <div class="ie-item" onclick="highlightIntent(this)">
+            <div class="ie-sentence">"Put on some tunes"</div>
+            <div class="ie-intent">Intent: PlayMusic</div>
+          </div>
+          <div class="ie-item" onclick="highlightIntent(this)">
+            <div class="ie-sentence">"Start the music please"</div>
+            <div class="ie-intent">Intent: PlayMusic</div>
+          </div>
+          <div class="ie-item" onclick="highlightIntent(this)">
+            <div class="ie-sentence">"Music ho jaye!"</div>
+            <div class="ie-intent">Intent: PlayMusic</div>
+          </div>
+          <div class="ie-item" onclick="highlightIntent(this)">
+            <div class="ie-sentence">"Something to listen to"</div>
+            <div class="ie-intent">Intent: PlayMusic</div>
+          </div>
+        </div>
+        <div class="intent-result">🤖 Alexa correctly plays music for ALL of these — because NLU understands meaning, not just words!</div>
+      </div>
+    </div>
+
+    <div class="slot-filling">
+      <h3>🧩 Slot Filling — Extracting Information</h3>
+      <div class="slot-demo">
+        <div class="slot-sentence">"Set an alarm for <span class="slot-hi time-slot">6:30 AM</span> <span class="slot-hi day-slot">tomorrow</span>"</div>
+        <div class="slots-extracted">
+          <div class="se-row"><div class="se-slot">⏰ TIME slot:</div><div class="se-val">6:30 AM</div></div>
+          <div class="se-row"><div class="se-slot">📅 DATE slot:</div><div class="se-val">Tomorrow (25 May 2026)</div></div>
+          <div class="se-row"><div class="se-slot">🎯 ACTION:</div><div class="se-val">SetAlarm</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="ai-example">
+      <div class="ae-title">📌 Class 8 Example</div>
+      <div class="ae-text">Think about how you understand "Can you pass the salt?" — you know it's not literally a question about your ability, but a request. NLU teaches Alexa to understand the <em>real meaning</em> behind sentences, just like you do!</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     AI TECHNOLOGY 4 — KNOWLEDGE GRAPH
+     ============================================================ -->
+<section class="ai-section alt-ai" id="ai4">
+  <div class="sec-inner">
+    <div class="ai-num-badge">AI #4</div>
+    <div class="sec-tag" style="background:linear-gradient(135deg,#10b981,#059669)">📚 Knowledge Graph & Reasoning</div>
+    <h2>Alexa's "Brain" — The Knowledge Database</h2>
+
+    <div class="ai-def">
+      <div class="def-icon-big">📚</div>
+      <div>
+        <strong>Definition:</strong> A Knowledge Graph is a <em>massive database of facts</em> — billions of relationships between things (people, places, events, objects). Alexa uses AI-powered reasoning on this graph to answer questions accurately and make connections between facts.
+      </div>
+    </div>
+
+    <div class="kg-visual">
+      <h3>🕸️ How Knowledge is Stored — A Mini Example</h3>
+      <div class="graph-container" id="graphContainer">
+        <div class="graph-node central-node" style="top:40%;left:43%">🌍 India</div>
+        <div class="graph-node" style="top:10%;left:20%">🏛️ Capital: New Delhi</div>
+        <div class="graph-node" style="top:10%;left:65%">👥 Population: 1.4 Billion</div>
+        <div class="graph-node" style="top:65%;left:5%">🏏 Cricket</div>
+        <div class="graph-node" style="top:65%;left:75%">🗣️ Languages: 22+</div>
+        <div class="graph-node" style="top:82%;left:38%">🌆 Largest City: Mumbai</div>
+        <div class="graph-line" style="top:42%;left:46%;width:22%;transform:rotate(-40deg)"></div>
+        <div class="graph-line" style="top:42%;left:54%;width:22%;transform:rotate(40deg)"></div>
+        <div class="graph-line" style="top:52%;left:30%;width:25%;transform:rotate(50deg)"></div>
+        <div class="graph-line" style="top:52%;left:54%;width:22%;transform:rotate(-50deg)"></div>
+        <div class="graph-line" style="top:58%;left:44%;width:2%;transform:rotate(90deg) scaleY(5)"></div>
+      </div>
+      <div class="kg-caption">Alexa's actual knowledge graph has <strong>billions</strong> of such connections!</div>
+    </div>
+
+    <div class="kg-qa-demo">
+      <h3>❓ Watch Alexa Reason Through a Question</h3>
+      <div class="qa-chain-demo">
+        <div class="qa-q-box">
+          <div class="qa-icon">🗣️</div>
+          <div class="qa-q">"Alexa, who is the Prime Minister of India?"</div>
+        </div>
+        <div class="qa-reasoning">
+          <div class="qr-step" style="animation-delay:0.2s">
+            <div class="qr-num">1</div>
+            <div class="qr-text">Look up entity: <strong>"India"</strong> in knowledge graph</div>
+          </div>
+          <div class="qr-step" style="animation-delay:0.4s">
+            <div class="qr-num">2</div>
+            <div class="qr-text">Find relationship: <strong>"has_prime_minister"</strong></div>
+          </div>
+          <div class="qr-step" style="animation-delay:0.6s">
+            <div class="qr-num">3</div>
+            <div class="qr-text">Retrieve connected node: <strong>"Narendra Modi"</strong></div>
+          </div>
+          <div class="qr-step" style="animation-delay:0.8s">
+            <div class="qr-num">4</div>
+            <div class="qr-text">Check date relevance — is information current? ✅ Yes</div>
+          </div>
+        </div>
+        <div class="qa-a-box">
+          <div class="qa-icon">🤖</div>
+          <div class="qa-a">"The Prime Minister of India is Narendra Modi."</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="ai-example">
+      <div class="ae-title">📌 Class 8 Example</div>
+      <div class="ae-text">Imagine a huge spider web where every dot is a fact and every thread is a relationship. When Alexa gets a question, she jumps along the threads to find the answer — like following clues in a treasure hunt! This is exactly how a Knowledge Graph works.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     AI TECHNOLOGY 5 — CONTEXT & DIALOGUE MANAGEMENT
+     ============================================================ -->
+<section class="ai-section" id="ai5">
+  <div class="sec-inner">
+    <div class="ai-num-badge">AI #5</div>
+    <div class="sec-tag" style="background:linear-gradient(135deg,#06b6d4,#0891b2)">💬 Context & Dialogue Management</div>
+    <h2>Remembering the Conversation — Context AI</h2>
+
+    <div class="ai-def">
+      <div class="def-icon-big">💬</div>
+      <div>
+        <strong>Definition:</strong> Dialogue Management is the AI that tracks the <em>full conversation history</em> and maintains context across multiple turns. This is what allows Alexa to understand pronouns like "she", "it", "him" in follow-up questions — because she remembers what you were just talking about!
+      </div>
+    </div>
+
+    <div class="dialogue-demo">
+      <h3>🗣️ Multi-Turn Conversation — Context in Action!</h3>
+      <div class="chat-window">
+        <div class="cw-header">
+          <div class="cw-dot r"></div><div class="cw-dot y"></div><div class="cw-dot g"></div>
+          <span>Alexa Conversation</span>
+        </div>
+        <div class="chat-messages" id="chatMessages">
+          <div class="chat-msg user-turn">
+            <div class="cm-avatar">👦</div>
+            <div class="cm-bubble">"Who is Sachin Tendulkar?"</div>
+          </div>
+          <div class="chat-msg ai-turn">
+            <div class="cm-avatar">🔵</div>
+            <div class="cm-bubble">Sachin Tendulkar is an Indian former cricketer, widely regarded as one of the greatest batsmen of all time. He scored 100 international centuries.</div>
+            <div class="cm-context">📌 Context stored: <em>Sachin Tendulkar = subject</em></div>
+          </div>
+          <div class="chat-msg user-turn">
+            <div class="cm-avatar">👦</div>
+            <div class="cm-bubble">"How old is <span class="context-ref">he</span>?"</div>
+            <div class="context-arrow">⬆️ "he" = Sachin Tendulkar (from context)</div>
+          </div>
+          <div class="chat-msg ai-turn">
+            <div class="cm-avatar">🔵</div>
+            <div class="cm-bubble">Sachin Tendulkar is 51 years old. He was born on April 24, 1973.</div>
+          </div>
+          <div class="chat-msg user-turn">
+            <div class="cm-avatar">👦</div>
+            <div class="cm-bubble">"When did <span class="context-ref">he</span> retire?"</div>
+          </div>
+          <div class="chat-msg ai-turn">
+            <div class="cm-avatar">🔵</div>
+            <div class="cm-bubble">Sachin Tendulkar retired from all forms of cricket on November 16, 2013, after his 200th Test match.</div>
+            <div class="cm-context">📌 Context maintained across 3 turns!</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="ai-example">
+      <div class="ae-title">📌 Class 8 Example</div>
+      <div class="ae-text">When you're having a conversation with your friend about a movie and you say "Did you like it?" — your friend knows "it" means the movie, not something random. Alexa's Context AI does the same thing — it remembers what you were talking about and fills in the blanks!</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     AI TECHNOLOGY 6 — NLG (RESPONSE GENERATION)
+     ============================================================ -->
+<section class="ai-section alt-ai" id="ai6">
+  <div class="sec-inner">
+    <div class="ai-num-badge">AI #6</div>
+    <div class="sec-tag" style="background:linear-gradient(135deg,#ec4899,#be185d)">✍️ Natural Language Generation (NLG)</div>
+    <h2>Crafting the Perfect Reply</h2>
+
+    <div class="ai-def">
+      <div class="def-icon-big">✍️</div>
+      <div>
+        <strong>Definition:</strong> Natural Language Generation (NLG) is the AI that <em>converts data or facts into natural, human-like sentences</em>. Once Alexa knows the answer (e.g., "temperature = 32°C"), NLG builds a proper spoken reply: "It is 32 degrees Celsius today, quite warm!"
+      </div>
+    </div>
+
+    <div class="nlg-demo">
+      <h3>🔬 From Data to Natural Reply</h3>
+      <div class="nlg-flow">
+        <div class="nlg-input">
+          <h4>📦 Raw Data Retrieved</h4>
+          <div class="nlg-data">
+            <div class="nd-row"><span class="nd-key">city:</span><span class="nd-val">"Delhi"</span></div>
+            <div class="nd-row"><span class="nd-key">temp:</span><span class="nd-val">38</span></div>
+            <div class="nd-row"><span class="nd-key">unit:</span><span class="nd-val">"Celsius"</span></div>
+            <div class="nd-row"><span class="nd-key">condition:</span><span class="nd-val">"Sunny"</span></div>
+            <div class="nd-row"><span class="nd-key">humidity:</span><span class="nd-val">45</span></div>
+          </div>
+        </div>
+        <div class="nlg-arrow">→<br><span>NLG<br>AI</span></div>
+        <div class="nlg-output">
+          <h4>🗣️ Natural Reply Generated</h4>
+          <div class="nlg-reply" id="nlgReply">
+            <span class="nlg-word" style="animation-delay:0.1s">Currently</span>
+            <span class="nlg-word" style="animation-delay:0.2s">in</span>
+            <span class="nlg-word" style="animation-delay:0.3s">Delhi,</span>
+            <span class="nlg-word" style="animation-delay:0.4s">it</span>
+            <span class="nlg-word" style="animation-delay:0.5s">is</span>
+            <span class="nlg-word nlg-hi" style="animation-delay:0.6s">38°C</span>
+            <span class="nlg-word" style="animation-delay:0.7s">with</span>
+            <span class="nlg-word nlg-hi" style="animation-delay:0.8s">sunny</span>
+            <span class="nlg-word" style="animation-delay:0.9s">skies.</span>
+            <span class="nlg-word" style="animation-delay:1.0s">Quite</span>
+            <span class="nlg-word" style="animation-delay:1.1s">a</span>
+            <span class="nlg-word" style="animation-delay:1.2s">hot</span>
+            <span class="nlg-word" style="animation-delay:1.3s">day!</span>
+            <span class="nlg-word" style="animation-delay:1.4s">🌞</span>
+          </div>
+        </div>
+      </div>
+
+      <h3>🎭 Personalised & Contextual Replies</h3>
+      <div class="nlg-variants">
+        <div class="nv-label">Question: "How's the weather?"</div>
+        <div class="nv-grid">
+          <div class="nv-card nv-blue">
+            <div class="nv-type">Informative Style</div>
+            <div class="nv-reply">"The temperature is 38°C with 45% humidity and sunny conditions."</div>
+          </div>
+          <div class="nv-card nv-purple">
+            <div class="nv-type">Conversational Style</div>
+            <div class="nv-reply">"It's really hot out there today — 38°C and sunny! Maybe carry water!"</div>
+          </div>
+          <div class="nv-card nv-green">
+            <div class="nv-type">Brief Style</div>
+            <div class="nv-reply">"38°C, sunny."</div>
+          </div>
+        </div>
+        <div class="nv-note">NLG uses Machine Learning to pick the most natural style based on context!</div>
+      </div>
+    </div>
+
+    <div class="ai-example">
+      <div class="ae-title">📌 Class 8 Example</div>
+      <div class="ae-text">When you write an essay about "38°C sunny weather in Delhi", you're doing NLG! You take bare facts and turn them into beautiful, readable sentences. Alexa's NLG AI does this automatically, in milliseconds, for any topic!</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     AI TECHNOLOGY 7 — TEXT TO SPEECH (TTS)
+     ============================================================ -->
+<section class="ai-section" id="ai7">
+  <div class="sec-inner">
+    <div class="ai-num-badge">AI #7</div>
+    <div class="sec-tag" style="background:linear-gradient(135deg,#f97316,#c2410c)">🔊 Text-to-Speech (TTS / Neural Voice)</div>
+    <h2>Giving Alexa Her Voice</h2>
+
+    <div class="ai-def">
+      <div class="def-icon-big">🔊</div>
+      <div>
+        <strong>Definition:</strong> Text-to-Speech (TTS) is the AI that <em>converts the written text reply into a natural-sounding human voice</em>. Amazon uses a technology called <strong>Neural TTS</strong> — powered by Deep Learning — to make Alexa's voice sound warm, natural, and human, with correct intonation and rhythm.
+      </div>
+    </div>
+
+    <div class="tts-demo">
+      <h3>🔬 Old TTS vs Modern Neural TTS</h3>
+      <div class="tts-compare">
+        <div class="tts-col tts-old">
+          <h4>❌ Old Robot Voice (Rule-Based TTS)</h4>
+          <div class="old-wave">
+            <div class="ow-bar" style="height:50%"></div>
+            <div class="ow-bar" style="height:50%"></div>
+            <div class="ow-bar" style="height:50%"></div>
+            <div class="ow-bar" style="height:50%"></div>
+            <div class="ow-bar" style="height:50%"></div>
+            <div class="ow-bar" style="height:50%"></div>
+            <div class="ow-bar" style="height:50%"></div>
+            <div class="ow-bar" style="height:50%"></div>
+          </div>
+          <div class="tts-desc">Flat, mechanical, monotone. Every word sounds the same pitch. Very robotic and unnatural.</div>
+          <div class="tts-sample">HEL-LO. I. AM. A. RO-BOT. VOICE.</div>
+        </div>
+        <div class="tts-col tts-new">
+          <h4>✅ Neural TTS (Alexa's Voice)</h4>
+          <div class="new-wave">
+            <div class="nw-bar" style="height:30%"></div>
+            <div class="nw-bar" style="height:70%"></div>
+            <div class="nw-bar" style="height:45%"></div>
+            <div class="nw-bar" style="height:90%"></div>
+            <div class="nw-bar" style="height:55%"></div>
+            <div class="nw-bar" style="height:80%"></div>
+            <div class="nw-bar" style="height:40%"></div>
+            <div class="nw-bar" style="height:65%"></div>
+          </div>
+          <div class="tts-desc">Natural rhythm, rising and falling pitch, emotional tone. Sounds just like a real human!</div>
+          <div class="tts-sample-good">"Hello! I'm Alexa. How can I help you today? 😊"</div>
+        </div>
+      </div>
+
+      <div class="how-tts-works">
+        <h3>⚙️ How Neural TTS Works</h3>
+        <div class="tts-pipeline">
+          <div class="ttp-step">
+            <div class="ttp-icon">📝</div>
+            <div class="ttp-label">Text Input</div>
+            <div class="ttp-val">"It is 38°C today"</div>
+          </div>
+          <div class="ttp-arr">→</div>
+          <div class="ttp-step">
+            <div class="ttp-icon">🔤</div>
+            <div class="ttp-label">Phoneme Prediction</div>
+            <div class="ttp-val">ɪt ɪz θɜːti eɪt...</div>
+          </div>
+          <div class="ttp-arr">→</div>
+          <div class="ttp-step">
+            <div class="ttp-icon">📈</div>
+            <div class="ttp-label">Prosody Prediction</div>
+            <div class="ttp-val">Pitch · Rhythm · Stress</div>
+          </div>
+          <div class="ttp-arr">→</div>
+          <div class="ttp-step">
+            <div class="ttp-icon">🌊</div>
+            <div class="ttp-label">Waveform Generation</div>
+            <div class="ttp-val">Audio signal produced</div>
+          </div>
+          <div class="ttp-arr">→</div>
+          <div class="ttp-step">
+            <div class="ttp-icon">🔊</div>
+            <div class="ttp-label">Speaker Output</div>
+            <div class="ttp-val">You hear the voice!</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="ai-example">
+      <div class="ae-title">📌 Class 8 Example</div>
+      <div class="ae-text">Remember old computer voices that sounded like robots? (Like "YOUR. CALL. IS. IMPORTANT. TO. US.") Neural TTS changed everything! Alexa was trained on hours of human speech recordings, and a Deep Learning model learned to copy the natural patterns of human voice so well that you can't tell the difference!</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     AI TECHNOLOGY 8 — MACHINE LEARNING & PERSONALISATION
+     ============================================================ -->
+<section class="ai-section alt-ai" id="ai8">
+  <div class="sec-inner">
+    <div class="ai-num-badge">AI #8</div>
+    <div class="sec-tag" style="background:linear-gradient(135deg,#6366f1,#4338ca)">🎯 Machine Learning & Personalisation</div>
+    <h2>Alexa Gets Smarter Every Day — Just for You!</h2>
+
+    <div class="ai-def">
+      <div class="def-icon-big">🎯</div>
+      <div>
+        <strong>Definition:</strong> Machine Learning Personalisation allows Alexa to <em>learn your preferences, habits, and patterns over time</em>. She remembers your music taste, shopping habits, smart home routines, and even how you speak — getting more helpful with every interaction!
+      </div>
+    </div>
+
+    <div class="personalisation-demo">
+      <h3>📈 How Alexa Learns About You</h3>
+      <div class="learn-timeline">
+        <div class="lt-item">
+          <div class="lt-day">Day 1</div>
+          <div class="lt-event">You ask for "Hindi songs" → Alexa plays Arijit Singh</div>
+          <div class="lt-learn">📝 Learns: You like Hindi music</div>
+        </div>
+        <div class="lt-item">
+          <div class="lt-day">Day 3</div>
+          <div class="lt-event">You set alarm at 6 AM every day</div>
+          <div class="lt-learn">📝 Learns: Your wake-up routine</div>
+        </div>
+        <div class="lt-item">
+          <div class="lt-day">Day 7</div>
+          <div class="lt-event">You ask "Alexa, start my morning" → she plays music + reads news automatically!</div>
+          <div class="lt-learn">🌟 Personalised routine created!</div>
+        </div>
+        <div class="lt-item">
+          <div class="lt-day">Day 30</div>
+          <div class="lt-event">Alexa suggests "It's 6 AM — should I start your morning routine?" before you even ask!</div>
+          <div class="lt-learn">🚀 Proactive personalisation!</div>
+        </div>
+      </div>
+
+      <div class="ml-types-alexa">
+        <h3>🧩 ML Algorithms Working Inside Alexa</h3>
+        <div class="mla-grid">
+          <div class="mla-card">
+            <div class="mla-icon">🎵</div>
+            <h4>Collaborative Filtering</h4>
+            <p>Finds users with similar taste and recommends what they loved. "People who like Arijit Singh also loved AR Rahman!"</p>
+          </div>
+          <div class="mla-card">
+            <div class="mla-icon">📊</div>
+            <h4>Time-Series Prediction</h4>
+            <p>Analyses your usage patterns by time of day. Knows you want news at 7 AM and bedtime stories at 10 PM!</p>
+          </div>
+          <div class="mla-card">
+            <div class="mla-icon">🛒</div>
+            <h4>Purchase Prediction</h4>
+            <p>Predicts when you're likely to run out of household items and suggests reordering before you even notice!</p>
+          </div>
+          <div class="mla-card">
+            <div class="mla-icon">🗣️</div>
+            <h4>Speech Adaptation</h4>
+            <p>Fine-tunes the ASR model specifically for your voice, accent, and pronunciation over time.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="ai-example">
+      <div class="ae-title">📌 Class 8 Example</div>
+      <div class="ae-text">A new student joins your class and doesn't know anyone. After a month, they know everyone's names, habits, and what makes each person laugh. Alexa does the same thing — she "gets to know you" through Machine Learning, becoming your personalised AI friend!</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     COMPLETE ALEXA AI SUMMARY
+     ============================================================ -->
+<section class="summary-section" id="summary">
+  <div class="sec-inner">
+    <div class="sec-tag">🏆 Complete Summary</div>
+    <h2>All 8 AIs Working Together</h2>
+    <p class="sec-sub">When you say <em>"Alexa, play Bollywood songs at volume 7"</em> — here's every AI that fires:</p>
+
+    <div class="summary-cards">
+      <div class="sum-ai-card" style="border-color:#00adef">
+        <div class="sac-num">1</div>
+        <div class="sac-icon">👂</div>
+        <div class="sac-name">Wake Word</div>
+        <div class="sac-action">Hears "Alexa" → wakes up</div>
+        <div class="sac-tech">Neural Network (on-device)</div>
+      </div>
+      <div class="sum-ai-card" style="border-color:#ff9900">
+        <div class="sac-num">2</div>
+        <div class="sac-icon">🎙️</div>
+        <div class="sac-name">ASR</div>
+        <div class="sac-action">Converts voice → text</div>
+        <div class="sac-tech">RNN / Transformer Model</div>
+      </div>
+      <div class="sum-ai-card" style="border-color:#a855f7">
+        <div class="sac-num">3</div>
+        <div class="sac-icon">🧠</div>
+        <div class="sac-name">NLU</div>
+        <div class="sac-action">Finds Intent + Entities</div>
+        <div class="sac-tech">BERT Language Model</div>
+      </div>
+      <div class="sum-ai-card" style="border-color:#10b981">
+        <div class="sac-num">4</div>
+        <div class="sac-icon">📚</div>
+        <div class="sac-name">Knowledge</div>
+        <div class="sac-action">Retrieves the answer</div>
+        <div class="sac-tech">Knowledge Graph + Search</div>
+      </div>
+      <div class="sum-ai-card" style="border-color:#06b6d4">
+        <div class="sac-num">5</div>
+        <div class="sac-icon">💬</div>
+        <div class="sac-name">Context AI</div>
+        <div class="sac-action">Tracks conversation</div>
+        <div class="sac-tech">Dialogue State Tracking</div>
+      </div>
+      <div class="sum-ai-card" style="border-color:#ec4899">
+        <div class="sac-num">6</div>
+        <div class="sac-icon">✍️</div>
+        <div class="sac-name">NLG</div>
+        <div class="sac-action">Builds the reply sentence</div>
+        <div class="sac-tech">GPT-style Language Model</div>
+      </div>
+      <div class="sum-ai-card" style="border-color:#f97316">
+        <div class="sac-num">7</div>
+        <div class="sac-icon">🔊</div>
+        <div class="sac-name">TTS</div>
+        <div class="sac-action">Speaks the reply</div>
+        <div class="sac-tech">Neural TTS (WaveNet-style)</div>
+      </div>
+      <div class="sum-ai-card" style="border-color:#6366f1">
+        <div class="sac-num">8</div>
+        <div class="sac-icon">🎯</div>
+        <div class="sac-name">Personalisation</div>
+        <div class="sac-action">Remembers your preferences</div>
+        <div class="sac-tech">Collaborative Filtering + ML</div>
+      </div>
+    </div>
+
+    <div class="final-flow">
+      <h3>⚡ The Complete 300ms Journey</h3>
+      <div class="ff-timeline">
+        <div class="ff-bar">
+          <div class="ff-seg" style="width:3%;background:#00adef" title="Wake Word">1</div>
+          <div class="ff-seg" style="width:23%;background:#ff9900" title="ASR">2</div>
+          <div class="ff-seg" style="width:17%;background:#a855f7" title="NLU">3</div>
+          <div class="ff-seg" style="width:23%;background:#10b981" title="Knowledge">4</div>
+          <div class="ff-seg" style="width:17%;background:#ec4899" title="NLG">5</div>
+          <div class="ff-seg" style="width:17%;background:#f97316" title="TTS">6</div>
+        </div>
+        <div class="ff-labels">
+          <span>0ms</span>
+          <span>100ms</span>
+          <span>200ms</span>
+          <span>300ms</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="cta-section-inner">
+      <div class="cta-links">
+        <a href="index.html" class="cta-btn-sec">← Back to Slides</a>
+        <a href="worksheet.html" class="cta-btn-sec">📝 Worksheet</a>
+        <a href="teachable-machine.html" class="cta-btn-sec">🤖 Teachable Machine</a>
+      </div>
+      <div class="credit-box">
+        <span>👨‍🏫</span>
+        <div>
+          <strong>Biju Barman</strong> · PRT Computer<br>
+          <span>Notre Dame Academy NTPC Salakati · Class 8 Computer Science</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Side navigation -->
+<div class="side-nav">
+  <a href="#hero" class="sn-dot active" title="Intro"></a>
+  <a href="#pipeline" class="sn-dot" title="Pipeline"></a>
+  <a href="#ai1" class="sn-dot" title="Wake Word"></a>
+  <a href="#ai2" class="sn-dot" title="ASR"></a>
+  <a href="#ai3" class="sn-dot" title="NLU"></a>
+  <a href="#ai4" class="sn-dot" title="Knowledge"></a>
+  <a href="#ai5" class="sn-dot" title="Context"></a>
+  <a href="#ai6" class="sn-dot" title="NLG"></a>
+  <a href="#ai7" class="sn-dot" title="TTS"></a>
+  <a href="#ai8" class="sn-dot" title="ML"></a>
+  <a href="#summary" class="sn-dot" title="Summary"></a>
+</div>
+
+<script src="alexa-ai.js"></script>
+</body>
+</html>

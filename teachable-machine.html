@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teachable Machine by Google | AI for Class 8</title>
+  <meta name="description" content="Learn Google Teachable Machine — how AI is trained step by step with images, sounds, and poses. Interactive guide for Class 8 students." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="tm.css" />
+</head>
+<body>
+
+<!-- Animated background grid -->
+<div class="grid-bg"></div>
+<div class="particles" id="particles"></div>
+
+<!-- TOP NAV -->
+<nav class="tnav">
+  <a href="index.html" class="tnav-back">← Slides</a>
+  <div class="tnav-brand">
+    <div class="google-dot g-blue"></div>
+    <div class="google-dot g-red"></div>
+    <div class="google-dot g-yellow"></div>
+    <div class="google-dot g-green"></div>
+    <span>Teachable Machine</span>
+  </div>
+  <div class="tnav-right">
+    <span class="teacher-pill">👨‍🏫 Biju Barman · Notre Dame Academy</span>
+  </div>
+</nav>
+
+<!-- ============================================================
+     SECTION 1 — HERO
+     ============================================================ -->
+<section class="tm-hero" id="s0">
+  <div class="hero-inner">
+    <div class="hero-left">
+      <div class="hero-tag">🧠 Google AI Experiment</div>
+      <h1 class="hero-title">
+        Teachable<br>
+        <span class="google-gradient">Machine</span>
+      </h1>
+      <p class="hero-sub">Train a computer to recognise images, sounds, and poses — <em>in your browser, in minutes — with zero coding!</em></p>
+      <div class="hero-chips">
+        <span class="hchip">🖼️ Image Model</span>
+        <span class="hchip">🎤 Sound Model</span>
+        <span class="hchip">🧍 Pose Model</span>
+      </div>
+      <a href="https://teachablemachine.withgoogle.com" target="_blank" rel="noopener" class="try-btn">Try It Live 🚀</a>
+    </div>
+    <div class="hero-right">
+      <div class="tm-screen">
+        <div class="screen-header">
+          <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+          <span>teachablemachine.withgoogle.com</span>
+        </div>
+        <div class="screen-body">
+          <div class="tm-class-card active-class">
+            <div class="class-label">Class 1: 👍 Thumbs Up</div>
+            <div class="sample-strip">
+              <div class="sample-box">👍</div><div class="sample-box">👍</div><div class="sample-box">👍</div>
+              <div class="sample-count">84 samples</div>
+            </div>
+          </div>
+          <div class="tm-class-card">
+            <div class="class-label">Class 2: 👎 Thumbs Down</div>
+            <div class="sample-strip">
+              <div class="sample-box">👎</div><div class="sample-box">👎</div><div class="sample-box">👎</div>
+              <div class="sample-count">79 samples</div>
+            </div>
+          </div>
+          <div class="train-btn-fake">
+            <div class="train-btn-inner">⚡ Train Model</div>
+          </div>
+          <div class="progress-fake">
+            <div class="progress-bar-fake" id="trainBar"></div>
+          </div>
+          <div class="output-fake">
+            <div class="output-row">
+              <span>👍 Thumbs Up</span>
+              <div class="conf-bar"><div class="conf-fill" style="width:92%"></div></div>
+              <span class="conf-val">92%</span>
+            </div>
+            <div class="output-row">
+              <span>👎 Thumbs Down</span>
+              <div class="conf-bar"><div class="conf-fill low" style="width:8%"></div></div>
+              <span class="conf-val">8%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-hint">Scroll down to explore ↓</div>
+</section>
+
+<!-- ============================================================
+     SECTION 2 — WHAT IS TEACHABLE MACHINE?
+     ============================================================ -->
+<section class="tm-section" id="s1">
+  <div class="section-inner">
+    <div class="s-tag">📖 Introduction</div>
+    <h2>What is Teachable Machine?</h2>
+    <div class="def-block">
+      <div class="def-icon">🤖</div>
+      <div>
+        <strong>Definition:</strong> Teachable Machine is a <em>free, easy-to-use web tool made by Google</em> that lets anyone — even without coding knowledge — train an Artificial Intelligence (AI) model by simply showing it examples. You teach the machine what to recognise, and it learns!
+      </div>
+    </div>
+    <div class="three-facts">
+      <div class="fact-card fc-blue">
+        <div class="fact-emoji">🌐</div>
+        <h3>Runs in Browser</h3>
+        <p>No software installation needed. Open the website, train your model, and export it instantly.</p>
+      </div>
+      <div class="fact-card fc-purple">
+        <div class="fact-emoji">⚡</div>
+        <h3>Real Machine Learning</h3>
+        <p>It uses the same real AI techniques (Neural Networks, Transfer Learning) that big companies use!</p>
+      </div>
+      <div class="fact-card fc-cyan">
+        <div class="fact-emoji">👨‍👩‍👧‍👦</div>
+        <h3>Made for Everyone</h3>
+        <p>Teachers, students, artists, and developers can all use it. No programming experience needed!</p>
+      </div>
+    </div>
+    <div class="quote-box">
+      <div class="quote-mark">"</div>
+      <div class="quote-text">Teachable Machine makes machine learning accessible to everyone — turning the complex science of AI into a simple, fun, interactive experience.</div>
+      <div class="quote-src">— Google Creative Lab</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECTION 3 — 3 TYPES OF MODELS
+     ============================================================ -->
+<section class="tm-section alt-section" id="s2">
+  <div class="section-inner">
+    <div class="s-tag">🗂️ Model Types</div>
+    <h2>Three Types of Models You Can Create</h2>
+    <p class="s-sub">Teachable Machine can recognise three kinds of things from the real world:</p>
+    <div class="model-showcase">
+
+      <div class="model-card mc-blue">
+        <div class="model-num">01</div>
+        <div class="model-icon-big">🖼️</div>
+        <h3>Image Model</h3>
+        <div class="model-desc">Teaches the AI to recognise objects, gestures, or scenes from a camera or photos.</div>
+        <div class="model-examples">
+          <div class="m-ex">Cat vs Dog recognition</div>
+          <div class="m-ex">👍 Thumbs up / 👎 Down</div>
+          <div class="m-ex">Recycling bin sorting</div>
+          <div class="m-ex">Mask detection</div>
+        </div>
+        <div class="model-how">📷 Uses: Camera / Uploaded images</div>
+      </div>
+
+      <div class="model-card mc-green">
+        <div class="model-num">02</div>
+        <div class="model-icon-big">🎤</div>
+        <h3>Audio / Sound Model</h3>
+        <div class="model-desc">Teaches the AI to recognise different sounds, words, or background noise using a microphone.</div>
+        <div class="model-examples">
+          <div class="m-ex">Clap vs Snap detection</div>
+          <div class="m-ex">Dog bark identifier</div>
+          <div class="m-ex">Musical instrument recognition</div>
+          <div class="m-ex">Keyword spotting</div>
+        </div>
+        <div class="model-how">🎙️ Uses: Microphone recordings</div>
+      </div>
+
+      <div class="model-card mc-orange">
+        <div class="model-num">03</div>
+        <div class="model-icon-big">🧍</div>
+        <h3>Pose Model</h3>
+        <div class="model-desc">Teaches the AI to recognise body positions and poses using your webcam and skeleton tracking.</div>
+        <div class="model-examples">
+          <div class="m-ex">Standing vs Sitting</div>
+          <div class="m-ex">Yoga pose identifier</div>
+          <div class="m-ex">Exercise form checker</div>
+          <div class="m-ex">Dance move recognition</div>
+        </div>
+        <div class="model-how">🦾 Uses: Body pose estimation (17 joints)</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECTION 4 — THE 5 STEPS OF AI APPLICATION
+     ============================================================ -->
+<section class="tm-section" id="s3">
+  <div class="section-inner">
+    <div class="s-tag">⚙️ AI Application Pipeline</div>
+    <h2>5 Steps of an AI Application</h2>
+    <p class="s-sub">Every AI project — from Teachable Machine to self-driving cars — follows these same 5 steps:</p>
+
+    <div class="pipeline">
+
+      <div class="pipe-step" data-step="1">
+        <div class="pipe-num">1</div>
+        <div class="pipe-body">
+          <div class="pipe-icon">🎯</div>
+          <h3>Define the Problem</h3>
+          <p>Decide <em>what you want AI to do</em>. Be specific! Good problems have clear goals.</p>
+          <div class="pipe-tm">
+            <div class="pipe-tm-label">In Teachable Machine:</div>
+            <div class="pipe-tm-ex">"I want my computer to tell apart a 👍 Thumbs Up from a ✋ Open Hand using the camera."</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pipe-arrow">↓</div>
+
+      <div class="pipe-step" data-step="2">
+        <div class="pipe-num">2</div>
+        <div class="pipe-body">
+          <div class="pipe-icon">📦</div>
+          <h3>Collect Data (Training Data)</h3>
+          <p>Gather many examples of each thing you want the AI to learn. <em>More data = smarter AI!</em></p>
+          <div class="pipe-tm">
+            <div class="pipe-tm-label">In Teachable Machine:</div>
+            <div class="pipe-tm-ex">You hold a 👍 in front of your webcam and record 100 photos. Then you record 100 photos of ✋. These become your training samples.</div>
+          </div>
+          <div class="data-vis">
+            <div class="data-class">
+              <div class="dc-label">Class 1: 👍</div>
+              <div class="dc-bar"><div class="dc-fill" style="width:85%"></div></div>
+              <div class="dc-count">85 images</div>
+            </div>
+            <div class="data-class">
+              <div class="dc-label">Class 2: ✋</div>
+              <div class="dc-bar"><div class="dc-fill" style="width:90%"></div></div>
+              <div class="dc-count">90 images</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pipe-arrow">↓</div>
+
+      <div class="pipe-step" data-step="3">
+        <div class="pipe-num">3</div>
+        <div class="pipe-body">
+          <div class="pipe-icon">🏋️</div>
+          <h3>Train the Model</h3>
+          <p>The AI studies all your examples and <em>learns the patterns</em> that make each class unique.</p>
+          <div class="pipe-tm">
+            <div class="pipe-tm-label">In Teachable Machine:</div>
+            <div class="pipe-tm-ex">You click "Train Model" and wait a few seconds. The AI runs your images through a Neural Network hundreds of times, adjusting itself until it gets it right!</div>
+          </div>
+          <div class="training-anim" id="trainingAnim">
+            <div class="neuron-row">
+              <div class="nn-node input-n">📷</div>
+              <div class="nn-node input-n">📷</div>
+              <div class="nn-node input-n">📷</div>
+            </div>
+            <div class="nn-arrows">→</div>
+            <div class="neuron-row hidden-nn">
+              <div class="nn-node h-n"></div>
+              <div class="nn-node h-n"></div>
+              <div class="nn-node h-n"></div>
+              <div class="nn-node h-n"></div>
+            </div>
+            <div class="nn-arrows">→</div>
+            <div class="neuron-row hidden-nn">
+              <div class="nn-node h-n"></div>
+              <div class="nn-node h-n"></div>
+              <div class="nn-node h-n"></div>
+            </div>
+            <div class="nn-arrows">→</div>
+            <div class="neuron-row">
+              <div class="nn-node out-n">👍</div>
+              <div class="nn-node out-n">✋</div>
+            </div>
+          </div>
+          <div class="train-progress">
+            <div class="tp-label">Training progress</div>
+            <div class="tp-bar"><div class="tp-fill" id="tpFill"></div></div>
+            <div class="tp-val" id="tpVal">0%</div>
+          </div>
+          <button class="sim-train-btn" onclick="simulateTrain()">▶ Simulate Training</button>
+        </div>
+      </div>
+
+      <div class="pipe-arrow">↓</div>
+
+      <div class="pipe-step" data-step="4">
+        <div class="pipe-num">4</div>
+        <div class="pipe-body">
+          <div class="pipe-icon">🧪</div>
+          <h3>Test the Model</h3>
+          <p>Show the AI new examples it has never seen. Check if it <em>predicts correctly</em>. If not, go back and add more data!</p>
+          <div class="pipe-tm">
+            <div class="pipe-tm-label">In Teachable Machine:</div>
+            <div class="pipe-tm-ex">The Preview panel shows a live camera feed. You make a 👍 gesture — does the bar go to 100%? If it's confused, you add more training samples.</div>
+          </div>
+          <div class="test-demo">
+            <div class="test-input">
+              <div class="camera-frame">
+                <div class="cam-inner">👍</div>
+                <div class="cam-label">Live Camera</div>
+              </div>
+            </div>
+            <div class="test-arrow">→</div>
+            <div class="test-results">
+              <div class="tr-bar-row">
+                <span class="tr-label">👍 Thumbs Up</span>
+                <div class="tr-bar"><div class="tr-fill high" id="trHigh"></div></div>
+                <span class="tr-pct" id="trHighPct">96%</span>
+              </div>
+              <div class="tr-bar-row">
+                <span class="tr-label">✋ Open Hand</span>
+                <div class="tr-bar"><div class="tr-fill low2" id="trLow"></div></div>
+                <span class="tr-pct" id="trLowPct">4%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pipe-arrow">↓</div>
+
+      <div class="pipe-step" data-step="5">
+        <div class="pipe-num">5</div>
+        <div class="pipe-body">
+          <div class="pipe-icon">🚀</div>
+          <h3>Deploy the Model</h3>
+          <p>Use your trained AI in a real application! <em>Share it, export it, or embed it</em> in a website or project.</p>
+          <div class="pipe-tm">
+            <div class="pipe-tm-label">In Teachable Machine:</div>
+            <div class="pipe-tm-ex">Click "Export Model" to download or get a link. Use it in Scratch, p5.js, websites, or apps. Your AI is now live for the world to use!</div>
+          </div>
+          <div class="deploy-options">
+            <div class="dep-opt">🌐 Shareable Link</div>
+            <div class="dep-opt">⬇️ Download Model</div>
+            <div class="dep-opt">🐱 Use in Scratch</div>
+            <div class="dep-opt">💻 Embed in Website</div>
+            <div class="dep-opt">📱 Mobile App</div>
+            <div class="dep-opt">🎮 Arduino / Hardware</div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- end pipeline -->
+  </div>
+</section>
+
+<!-- ============================================================
+     SECTION 5 — TRANSFER LEARNING (HOW IT REALLY WORKS)
+     ============================================================ -->
+<section class="tm-section alt-section" id="s4">
+  <div class="section-inner">
+    <div class="s-tag">🔬 Under the Hood</div>
+    <h2>How Does Teachable Machine Really Work?</h2>
+    <p class="s-sub">Teachable Machine uses a smart technique called <strong>Transfer Learning</strong></p>
+
+    <div class="tl-explainer">
+      <div class="tl-left">
+        <h3>🧠 What is Transfer Learning?</h3>
+        <div class="tl-def">
+          Transfer Learning is like using knowledge you already have to learn something new faster. Instead of training from scratch, Teachable Machine uses a pre-trained model (MobileNet) that already knows how to see, and then <em>adds your custom classes on top</em>!
+        </div>
+        <div class="tl-analogy">
+          <div class="ta-icon">💡</div>
+          <div>
+            <strong>Analogy:</strong> Imagine a student who already knows how to read English. Teaching them a new subject is much faster than teaching someone who can't read yet. Similarly, MobileNet already "knows how to see" — we just teach it <em>what to look for</em>!
+          </div>
+        </div>
+      </div>
+      <div class="tl-right">
+        <div class="tl-diagram">
+          <div class="tl-layer big-layer">
+            <div class="tl-layer-title">🤖 MobileNet (Pre-trained)</div>
+            <div class="tl-layer-sub">Trained by Google on 14 million images</div>
+            <div class="tl-layer-knows">
+              <span>Knows edges</span><span>Knows shapes</span><span>Knows textures</span><span>Knows colours</span>
+            </div>
+            <div class="frozen-badge">🔒 Frozen — Not Changed</div>
+          </div>
+          <div class="tl-plus">+</div>
+          <div class="tl-layer small-layer">
+            <div class="tl-layer-title">✨ Your Custom Layer</div>
+            <div class="tl-layer-sub">Trained by YOU in a few seconds</div>
+            <div class="tl-layer-knows">
+              <span>Class 1: 👍</span><span>Class 2: ✋</span><span>Class 3: ✌️</span>
+            </div>
+            <div class="trained-badge">⚡ Trained by You!</div>
+          </div>
+          <div class="tl-equals">=</div>
+          <div class="tl-layer result-layer">
+            <div class="tl-layer-title">🎯 Your Finished AI Model!</div>
+            <div class="tl-layer-sub">Smart + customised just for you</div>
+            <div class="accuracy-badge">✅ Accuracy: ~95%</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECTION 6 — STEP-BY-STEP GUIDE (INTERACTIVE)
+     ============================================================ -->
+<section class="tm-section" id="s5">
+  <div class="section-inner">
+    <div class="s-tag">📋 How-To Guide</div>
+    <h2>Step-by-Step: Build Your First AI Model</h2>
+    <p class="s-sub">Follow these steps to create a Thumbs Up / Thumbs Down classifier right now!</p>
+
+    <div class="howto-tabs">
+      <button class="ht-tab active" onclick="showStep(1)">1. Open</button>
+      <button class="ht-tab" onclick="showStep(2)">2. Classes</button>
+      <button class="ht-tab" onclick="showStep(3)">3. Samples</button>
+      <button class="ht-tab" onclick="showStep(4)">4. Train</button>
+      <button class="ht-tab" onclick="showStep(5)">5. Test</button>
+      <button class="ht-tab" onclick="showStep(6)">6. Export</button>
+    </div>
+
+    <div class="howto-panels">
+
+      <div class="ht-panel active" id="step1">
+        <div class="ht-content">
+          <div class="ht-icon">🌐</div>
+          <h3>Step 1: Open Teachable Machine</h3>
+          <p>Go to <strong>teachablemachine.withgoogle.com</strong> in any browser (Chrome works best). Click <em>"Get Started"</em> and choose <strong>"Image Project"</strong>.</p>
+          <div class="ht-screen">
+            <div class="hts-bar">
+              <div class="hts-dot"></div><div class="hts-dot"></div><div class="hts-dot"></div>
+              <div class="hts-url">teachablemachine.withgoogle.com</div>
+            </div>
+            <div class="hts-body step1-body">
+              <div class="tm-logo-fake">
+                <div class="google-dot g-blue"></div>
+                <div class="google-dot g-red"></div>
+                <div class="google-dot g-yellow"></div>
+                <div class="google-dot g-green"></div>
+                <span class="tm-logo-text">Teachable Machine</span>
+              </div>
+              <p style="color:#999;font-size:0.85rem;margin:0.5rem 0">A fast, easy way to create machine learning models for your sites, apps, and more – no expertise or coding required.</p>
+              <button class="get-started-fake">Get Started →</button>
+              <div class="project-choices">
+                <div class="pc active-pc">🖼️ Image Project</div>
+                <div class="pc">🎤 Audio Project</div>
+                <div class="pc">🧍 Pose Project</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ht-panel" id="step2">
+        <div class="ht-content">
+          <div class="ht-icon">🏷️</div>
+          <h3>Step 2: Name Your Classes</h3>
+          <p>You'll see two default classes. Rename them to describe what you want to teach. For this example, name them <strong>"Thumbs Up"</strong> and <strong>"Thumbs Down"</strong>.</p>
+          <div class="class-editor">
+            <div class="ce-class">
+              <div class="ce-header">
+                <div class="ce-color cb1"></div>
+                <input class="ce-input" value="Thumbs Up 👍" readonly />
+                <span class="ce-badge">Class 1</span>
+              </div>
+            </div>
+            <div class="ce-class">
+              <div class="ce-header">
+                <div class="ce-color cb2"></div>
+                <input class="ce-input" value="Thumbs Down 👎" readonly />
+                <span class="ce-badge">Class 2</span>
+              </div>
+            </div>
+            <div class="add-class-fake">+ Add a class</div>
+          </div>
+          <div class="ht-tip">💡 <strong>Tip:</strong> You can add more classes! For example: Class 3 = "Peace ✌️", Class 4 = "Fist ✊"</div>
+        </div>
+      </div>
+
+      <div class="ht-panel" id="step3">
+        <div class="ht-content">
+          <div class="ht-icon">📸</div>
+          <h3>Step 3: Add Training Samples</h3>
+          <p>Click <strong>"Webcam"</strong> under each class. Hold the gesture in front of your camera and hold down <strong>"Hold to Record"</strong>. Aim for <strong>at least 100 images per class</strong>.</p>
+          <div class="sample-demo">
+            <div class="sd-class sd-class1">
+              <div class="sd-header">Class 1: Thumbs Up 👍</div>
+              <div class="webcam-fake">
+                <div class="wcf-inner">👍</div>
+                <div class="wcf-overlay"></div>
+              </div>
+              <button class="record-fake pulsing">📷 Hold to Record</button>
+              <div class="sample-counter">
+                <div class="sc-bar"><div class="sc-fill" id="scFill1" style="width:0%"></div></div>
+                <span id="scNum1">0</span> / 100 samples
+              </div>
+            </div>
+            <div class="sd-class sd-class2">
+              <div class="sd-header">Class 2: Thumbs Down 👎</div>
+              <div class="webcam-fake">
+                <div class="wcf-inner">👎</div>
+                <div class="wcf-overlay"></div>
+              </div>
+              <button class="record-fake">📷 Hold to Record</button>
+              <div class="sample-counter">
+                <div class="sc-bar"><div class="sc-fill" id="scFill2" style="width:0%"></div></div>
+                <span id="scNum2">0</span> / 100 samples
+              </div>
+            </div>
+          </div>
+          <button class="sim-btn" onclick="simulateSamples()">▶ Simulate Recording</button>
+          <div class="ht-tip">💡 <strong>Tip:</strong> Vary your position, angle, and lighting to make a more robust model!</div>
+        </div>
+      </div>
+
+      <div class="ht-panel" id="step4">
+        <div class="ht-content">
+          <div class="ht-icon">🏋️</div>
+          <h3>Step 4: Train the Model</h3>
+          <p>Click the <strong>"Train Model"</strong> button. Teachable Machine will use your samples to train a Neural Network. This usually takes <strong>10–30 seconds</strong>. Do not close the tab!</p>
+          <div class="train-center">
+            <button class="train-big-btn" onclick="simulateTrainBtn()">⚡ Train Model</button>
+          </div>
+          <div class="training-panel" id="trainingPanel" style="display:none">
+            <div class="tp-title">🧠 Training in progress...</div>
+            <div class="epoch-bar">
+              <div class="epoch-fill" id="epochFill"></div>
+            </div>
+            <div class="epoch-stats" id="epochStats">Epoch 1/50 · Loss: 0.9821 · Accuracy: 51%</div>
+            <div class="nn-live" id="nnLive">
+              <div class="nnl-row">
+                <div class="nnl-node inp"></div>
+                <div class="nnl-node inp"></div>
+                <div class="nnl-node inp"></div>
+              </div>
+              <div class="nnl-arrow">→</div>
+              <div class="nnl-row">
+                <div class="nnl-node hid"></div>
+                <div class="nnl-node hid"></div>
+                <div class="nnl-node hid"></div>
+                <div class="nnl-node hid"></div>
+              </div>
+              <div class="nnl-arrow">→</div>
+              <div class="nnl-row">
+                <div class="nnl-node out" id="nnOut1">👍</div>
+                <div class="nnl-node out" id="nnOut2">👎</div>
+              </div>
+            </div>
+            <div class="training-done" id="trainingDone" style="display:none">
+              ✅ Training complete! Accuracy: <strong>97.4%</strong>
+            </div>
+          </div>
+          <div class="ht-tip">💡 <strong>What happens inside?</strong> The AI runs your images through hundreds of math calculations, adjusting tiny values (weights) until predictions are correct.</div>
+        </div>
+      </div>
+
+      <div class="ht-panel" id="step5">
+        <div class="ht-content">
+          <div class="ht-icon">🧪</div>
+          <h3>Step 5: Test Your Model</h3>
+          <p>A <strong>Preview</strong> window opens on the right. Show different gestures to the camera. The AI will show a <em>confidence bar</em> for each class in real time!</p>
+          <div class="preview-demo">
+            <div class="pd-left">
+              <div class="pd-cam">
+                <div class="pd-gesture" id="pdGesture">👍</div>
+                <div class="pd-label">Live Camera</div>
+              </div>
+            </div>
+            <div class="pd-right">
+              <div class="pd-title">Output</div>
+              <div class="pd-bar-row">
+                <span>👍 Thumbs Up</span>
+                <div class="pd-bar"><div class="pd-fill" id="pdFill1" style="width:94%"></div></div>
+                <span id="pdPct1">94%</span>
+              </div>
+              <div class="pd-bar-row">
+                <span>👎 Thumbs Down</span>
+                <div class="pd-bar"><div class="pd-fill pd-low" id="pdFill2" style="width:6%"></div></div>
+                <span id="pdPct2">6%</span>
+              </div>
+            </div>
+          </div>
+          <div class="gesture-switcher">
+            <button class="gs-btn active" onclick="switchGesture('up')">Show 👍</button>
+            <button class="gs-btn" onclick="switchGesture('down')">Show 👎</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="ht-panel" id="step6">
+        <div class="ht-content">
+          <div class="ht-icon">🚀</div>
+          <h3>Step 6: Export &amp; Use Your Model!</h3>
+          <p>Click <strong>"Export Model"</strong> to share your trained AI with the world!</p>
+          <div class="export-options">
+            <div class="eo-card eo-active">
+              <div class="eo-icon">🌐</div>
+              <h4>Shareable Link</h4>
+              <div class="eo-link">https://teachablemachine.withgoogle.com/models/aBcDeFgH/</div>
+              <div class="eo-desc">Share this URL and anyone can use your model!</div>
+            </div>
+            <div class="eo-card">
+              <div class="eo-icon">⬇️</div>
+              <h4>Download</h4>
+              <div class="eo-desc">Download <code>model.json</code> and use it locally in your own website or app.</div>
+            </div>
+            <div class="eo-card">
+              <div class="eo-icon">🐱</div>
+              <h4>Scratch / p5.js</h4>
+              <div class="eo-desc">Use the model inside a Scratch project or p5.js sketch without any coding.</div>
+            </div>
+          </div>
+          <div class="ht-tip">🎉 <strong>Congratulations!</strong> You have just built a real working AI model — from scratch — in under 5 minutes!</div>
+        </div>
+      </div>
+
+    </div><!-- end howto-panels -->
+  </div>
+</section>
+
+<!-- ============================================================
+     SECTION 7 — REAL WORLD EXAMPLES / PROJECTS
+     ============================================================ -->
+<section class="tm-section alt-section" id="s6">
+  <div class="section-inner">
+    <div class="s-tag">💡 Project Ideas</div>
+    <h2>Amazing Projects You Can Build!</h2>
+    <p class="s-sub">Teachable Machine has been used to build incredible real-world AI applications:</p>
+
+    <div class="projects-grid">
+
+      <div class="proj-card">
+        <div class="proj-emoji">♻️</div>
+        <div class="proj-cat">Class 8 Project</div>
+        <h3>Smart Recycling Bin</h3>
+        <p>Train AI to tell apart <strong>plastic, paper, and metal</strong> waste. Connect to a smart bin that sorts automatically!</p>
+        <div class="proj-classes">
+          <span>🟦 Plastic</span><span>📰 Paper</span><span>⚙️ Metal</span>
+        </div>
+      </div>
+
+      <div class="proj-card">
+        <div class="proj-emoji">🌿</div>
+        <div class="proj-cat">Science Project</div>
+        <h3>Plant Disease Detector</h3>
+        <p>Photograph <strong>healthy vs diseased leaves</strong> from your garden and train AI to detect plant diseases early!</p>
+        <div class="proj-classes">
+          <span>🌿 Healthy</span><span>🟡 Yellow</span><span>🍂 Diseased</span>
+        </div>
+      </div>
+
+      <div class="proj-card">
+        <div class="proj-emoji">🤲</div>
+        <div class="proj-cat">Accessibility</div>
+        <h3>Sign Language Translator</h3>
+        <p>Train AI to recognise <strong>hand signs</strong> for letters A–Z and translate them into text in real time!</p>
+        <div class="proj-classes">
+          <span>🤟 A, B, C...</span><span>✌️ Signs</span><span>📝 Text</span>
+        </div>
+      </div>
+
+      <div class="proj-card">
+        <div class="proj-emoji">😷</div>
+        <div class="proj-cat">Health & Safety</div>
+        <h3>Mask Detection System</h3>
+        <p>Train AI to check if a person is <strong>wearing a mask or not</strong> — useful for school gates and offices!</p>
+        <div class="proj-classes">
+          <span>😷 Mask On</span><span>😐 No Mask</span>
+        </div>
+      </div>
+
+      <div class="proj-card">
+        <div class="proj-emoji">🎵</div>
+        <div class="proj-cat">Music & Sound</div>
+        <h3>Instrument Identifier</h3>
+        <p>Record samples of <strong>guitar, tabla, flute, and piano</strong> sounds to build an AI that names the instrument playing!</p>
+        <div class="proj-classes">
+          <span>🎸 Guitar</span><span>🥁 Tabla</span><span>🎹 Piano</span>
+        </div>
+      </div>
+
+      <div class="proj-card">
+        <div class="proj-emoji">🧘</div>
+        <div class="proj-cat">Yoga & Fitness</div>
+        <h3>Yoga Pose Corrector</h3>
+        <p>Use Pose Model to detect if you're doing a <strong>yoga pose correctly</strong> — AI becomes your personal trainer!</p>
+        <div class="proj-classes">
+          <span>🧘 Correct</span><span>⚠️ Incorrect</span><span>✅ Perfect</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECTION 8 — AI STEPS SUMMARY (COMPARISON TABLE)
+     ============================================================ -->
+<section class="tm-section" id="s7">
+  <div class="section-inner">
+    <div class="s-tag">📊 Comparison</div>
+    <h2>Teachable Machine vs Professional AI</h2>
+    <p class="s-sub">The same 5 steps — just at different scales!</p>
+
+    <div class="compare-table-wrap">
+      <table class="compare-table">
+        <thead>
+          <tr>
+            <th>Step</th>
+            <th>🎓 Teachable Machine (You!)</th>
+            <th>🏢 Professional AI (Google, Tesla...)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>1. Define Problem</strong></td>
+            <td>👍 vs 👎 gesture recognition</td>
+            <td>Detect pedestrians on the road for autonomous driving</td>
+          </tr>
+          <tr>
+            <td><strong>2. Collect Data</strong></td>
+            <td>100 photos per class from webcam</td>
+            <td>Millions of road images collected by cameras on test vehicles</td>
+          </tr>
+          <tr>
+            <td><strong>3. Train Model</strong></td>
+            <td>30 seconds on your laptop browser</td>
+            <td>Weeks / months on thousands of powerful GPU servers</td>
+          </tr>
+          <tr>
+            <td><strong>4. Test Model</strong></td>
+            <td>Test with live webcam in preview panel</td>
+            <td>Millions of test cases; real-world driving tests over millions of km</td>
+          </tr>
+          <tr>
+            <td><strong>5. Deploy</strong></td>
+            <td>Share a link or download model.json</td>
+            <td>Deploy to car computers, cloud servers, or smartphones globally</td>
+          </tr>
+          <tr class="highlight-row">
+            <td><strong>Cost</strong></td>
+            <td>🆓 FREE!</td>
+            <td>💰 Millions of dollars</td>
+          </tr>
+          <tr class="highlight-row">
+            <td><strong>Time</strong></td>
+            <td>⚡ ~5 minutes</td>
+            <td>📅 Months to years</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="compare-note">
+      🌟 Same science, same steps — just a different scale. <strong>You are doing REAL AI!</strong>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECTION 9 — KEY VOCABULARY
+     ============================================================ -->
+<section class="tm-section alt-section" id="s8">
+  <div class="section-inner">
+    <div class="s-tag">📚 Key Words</div>
+    <h2>Vocabulary to Remember</h2>
+    <p class="s-sub">Click each card to flip and see the definition!</p>
+    <div class="vocab-grid">
+
+      <div class="vocab-card" onclick="this.classList.toggle('flipped')">
+        <div class="vc-front">Training Data</div>
+        <div class="vc-back">The examples (images, sounds, poses) you collect and use to teach the AI model what each class looks like.</div>
+      </div>
+
+      <div class="vocab-card" onclick="this.classList.toggle('flipped')">
+        <div class="vc-front">Class / Label</div>
+        <div class="vc-back">Each category you want the AI to recognise. Example: "Thumbs Up" and "Thumbs Down" are two classes.</div>
+      </div>
+
+      <div class="vocab-card" onclick="this.classList.toggle('flipped')">
+        <div class="vc-front">Model</div>
+        <div class="vc-back">The AI's "brain" after training. It is a mathematical structure that has learned to map inputs to correct output classes.</div>
+      </div>
+
+      <div class="vocab-card" onclick="this.classList.toggle('flipped')">
+        <div class="vc-front">Training</div>
+        <div class="vc-back">The process of showing many examples to the neural network so it can adjust its internal weights to make correct predictions.</div>
+      </div>
+
+      <div class="vocab-card" onclick="this.classList.toggle('flipped')">
+        <div class="vc-front">Accuracy</div>
+        <div class="vc-back">How often the AI gets the right answer. 95% accuracy means it predicts correctly 95 out of 100 times.</div>
+      </div>
+
+      <div class="vocab-card" onclick="this.classList.toggle('flipped')">
+        <div class="vc-front">Confidence</div>
+        <div class="vc-back">How sure the AI is about its prediction. 98% confidence means it is very sure. 51% means it is barely guessing!</div>
+      </div>
+
+      <div class="vocab-card" onclick="this.classList.toggle('flipped')">
+        <div class="vc-front">Transfer Learning</div>
+        <div class="vc-back">Reusing a model trained on a large dataset (like MobileNet trained on 14M images) as the starting point for a new, smaller task.</div>
+      </div>
+
+      <div class="vocab-card" onclick="this.classList.toggle('flipped')">
+        <div class="vc-front">MobileNet</div>
+        <div class="vc-back">Google's lightweight neural network pre-trained to recognise 1000 categories of images. Teachable Machine builds on top of it.</div>
+      </div>
+
+      <div class="vocab-card" onclick="this.classList.toggle('flipped')">
+        <div class="vc-front">Epoch</div>
+        <div class="vc-back">One complete pass of all training data through the neural network. Training usually runs for 50 epochs, improving a little each time.</div>
+      </div>
+
+      <div class="vocab-card" onclick="this.classList.toggle('flipped')">
+        <div class="vc-front">Deploy / Export</div>
+        <div class="vc-back">Saving and sharing the trained model so it can be used in real applications — websites, apps, Scratch projects, or hardware.</div>
+      </div>
+
+      <div class="vocab-card" onclick="this.classList.toggle('flipped')">
+        <div class="vc-front">Overfitting</div>
+        <div class="vc-back">When the AI memorises training data too well and fails on new, unseen data. Avoided by using more varied training samples.</div>
+      </div>
+
+      <div class="vocab-card" onclick="this.classList.toggle('flipped')">
+        <div class="vc-front">Inference</div>
+        <div class="vc-back">When a trained model makes a prediction on new data. Example: showing a new image to your finished model and getting a class output.</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECTION 10 — CTA / FINAL
+     ============================================================ -->
+<section class="tm-section cta-section" id="s9">
+  <div class="section-inner cta-inner">
+    <div class="cta-robot">🤖</div>
+    <h2 class="cta-title">Ready to Teach a Machine?</h2>
+    <p class="cta-sub">Open Teachable Machine right now and build your first AI model in 5 minutes — no coding needed!</p>
+    <div class="cta-steps">
+      <div class="cta-step"><span>1</span>Open the website</div>
+      <div class="cta-arrow">→</div>
+      <div class="cta-step"><span>2</span>Record samples</div>
+      <div class="cta-arrow">→</div>
+      <div class="cta-step"><span>3</span>Train your model</div>
+      <div class="cta-arrow">→</div>
+      <div class="cta-step"><span>4</span>Share with friends!</div>
+    </div>
+    <div class="cta-btns">
+      <a href="https://teachablemachine.withgoogle.com" target="_blank" rel="noopener" class="cta-primary">🚀 Open Teachable Machine</a>
+      <a href="index.html" class="cta-secondary">← Back to AI Slides</a>
+      <a href="worksheet.html" class="cta-secondary">📝 Practice Worksheet</a>
+    </div>
+    <div class="cta-credit">
+      <span>👨‍🏫</span>
+      <div>
+        <strong>Biju Barman</strong> · PRT Computer<br>
+        <span>Notre Dame Academy NTPC Salakati · Class 8 Computer Science</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Floating nav dots -->
+<div class="side-dots">
+  <a href="#s0" class="sd active" title="Hero"></a>
+  <a href="#s1" class="sd" title="What is TM?"></a>
+  <a href="#s2" class="sd" title="Model Types"></a>
+  <a href="#s3" class="sd" title="5 Steps of AI"></a>
+  <a href="#s4" class="sd" title="Transfer Learning"></a>
+  <a href="#s5" class="sd" title="How-To Guide"></a>
+  <a href="#s6" class="sd" title="Project Ideas"></a>
+  <a href="#s7" class="sd" title="Comparison"></a>
+  <a href="#s8" class="sd" title="Vocabulary"></a>
+  <a href="#s9" class="sd" title="Try It!"></a>
+</div>
+
+<script src="tm.js"></script>
+</body>
+</html>
